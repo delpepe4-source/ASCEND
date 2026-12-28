@@ -182,16 +182,18 @@ function renderWorkoutsHome() {
     workoutsView.innerHTML = `
         <header class="motion-workouts-header">
 
-            <button
-                class="motion-back-button motion-workouts-back"
-                type="button"
-                data-motion-action="back-to-motion"
-                aria-label="Back to Motion"
-            >‹</button>
+    <div class="motion-workouts-top">
+        <button
+            class="motion-back-button motion-workouts-back"
+            type="button"
+            data-motion-action="back-to-motion"
+            aria-label="Back to Motion"
+        >‹</button>
 
-            <div class="motion-workouts-eyebrow">
-                ASCEND / MOTION
-            </div>
+        <div class="motion-workouts-eyebrow">
+            ASCEND / MOTION
+        </div>
+    </div>
 
             <h1>Find your movement.</h1>
 
