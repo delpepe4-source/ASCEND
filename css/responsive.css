@@ -1,1 +1,48 @@
 
+
+/* =====================================
+   RESPONSIVE: SMALL PHONES
+===================================== */
+
+@media (max-width: 380px) {
+
+    .page {
+        padding: 23px 16px 25px;
+    }
+
+    .music-panel {
+        height: 290px;
+    }
+
+    .module-card {
+        height: 165px;
+    }
+
+    .quote {
+        font-size: 21px;
+    }
+
+    .music-content {
+        left: 17px;
+        right: 17px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE: TABLETS AND DESKTOP
+===================================== */
+
+@media (min-width: 768px) {
+
+    .page {
+        padding-top: 38px;
+    }
+
+    .music-panel {
+        height: 360px;
+    }
+
+    .module-card {
+        height: 205px;
+    }
+}
