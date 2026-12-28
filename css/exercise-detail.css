@@ -1,0 +1,496 @@
+
+/* =====================================
+   ASCEND: EXERCISE DETAIL
+===================================== */
+
+.exercise-detail-page {
+    --accent: var(--green);
+    --accent-light: var(--green-light);
+    --border: var(--line);
+    --text: var(--ivory);
+    --surface-light: var(--surface-raised);
+
+    width: 100%;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 25px 20px 35px;
+    color: var(--ivory);
+}
+
+/* HEADER */
+
+.exercise-detail-page .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 34px;
+}
+
+.exercise-detail-page .logo {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 18px;
+}
+
+.exercise-detail-page .logo span,
+.exercise-detail-page .footer-logo span {
+    color: var(--accent);
+}
+
+.exercise-detail-page .header-label {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.detail-back-button {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ivory);
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.exercise-detail-page .eyebrow {
+    color: var(--accent-light);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.exercise-detail-page h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(25px, 6vw, 32px);
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0 0 20px;
+}
+
+/* ILLUSTRATIONS */
+
+.exercise-detail-page .illustrations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.exercise-detail-page .illustrations.single {
+    grid-template-columns: 1fr;
+}
+
+.exercise-detail-page .illustrations.single .illustration {
+    width: 100%;
+    max-width: 300px;
+    justify-self: center;
+}
+
+.exercise-detail-page .illustration {
+    aspect-ratio: 1;
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.exercise-detail-page .illustration img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.exercise-detail-page .image-placeholder {
+    height: 100%;
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* ACCORDIONS */
+
+.exercise-detail-page .accordion {
+    border-bottom: 1px solid var(--border);
+}
+
+.exercise-detail-page .accordion-button {
+    background: transparent;
+    border: 0;
+    color: var(--ivory);
+    width: 100%;
+    padding: 17px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.exercise-detail-page .arrow {
+    color: var(--accent-light);
+    font-size: 18px;
+    transition: transform .3s ease;
+}
+
+.exercise-detail-page
+.accordion-button[aria-expanded="true"] .arrow {
+    transform: rotate(180deg);
+}
+
+.exercise-detail-page .accordion-content {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows .35s ease;
+}
+
+.exercise-detail-page .accordion-content.open {
+    grid-template-rows: 1fr;
+}
+
+.exercise-detail-page .accordion-inner {
+    overflow: hidden;
+}
+
+.exercise-detail-page .instructions {
+    padding: 0 0 18px;
+}
+
+.exercise-detail-page .instructions ol {
+    margin: 0;
+    padding-left: 23px;
+}
+
+.exercise-detail-page .instructions li {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.75;
+    padding-left: 5px;
+    margin-bottom: 9px;
+}
+
+.exercise-detail-page #executionInstructions li {
+    color: var(--ivory);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.exercise-detail-page .instructions li::marker {
+    color: var(--accent-light);
+    font-weight: 700;
+}
+
+.exercise-detail-page .instruction-empty {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* TIMER */
+
+.exercise-detail-page .timer-section {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.exercise-detail-page .set-progress {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    margin-bottom: 19px;
+}
+
+.exercise-detail-page .timer-status {
+    color: var(--accent-light);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    min-height: 16px;
+    margin-bottom: 13px;
+}
+
+/* ONE TRANSFORMING BUTTON */
+
+.exercise-detail-page .timer-button {
+    width: 100%;
+    max-width: 340px;
+    height: 62px;
+    margin: 0 auto;
+    border: 0;
+    border-radius: 5px;
+    background: var(--accent);
+    color: #101211;
+    font-family: var(--font-heading);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    transition:
+        width .4s ease,
+        height .4s ease,
+        border-radius .4s ease,
+        background .3s ease;
+}
+
+/* Only the active timer becomes circular */
+
+.exercise-detail-page .timer-button.circle {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--text);
+    padding: 0;
+    overflow: hidden;
+}
+
+.exercise-detail-page .timer-ring {
+    display: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.exercise-detail-page .timer-button.circle .timer-ring {
+    display: block;
+}
+
+.exercise-detail-page .timer-ring circle {
+    fill: none;
+    stroke-width: 4;
+}
+
+.exercise-detail-page .ring-track {
+    stroke: var(--border);
+}
+
+.exercise-detail-page .ring-progress {
+    stroke: var(--accent);
+    stroke-linecap: round;
+    stroke-dasharray: 565.49;
+    stroke-dashoffset: 565.49;
+    transition: stroke-dashoffset .25s linear;
+}
+
+.exercise-detail-page .timer-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: var(--text);
+    pointer-events: none;
+}
+
+.exercise-detail-page .timer-number {
+    font-family: var(--font-heading);
+    font-size: 33px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: inherit;
+}
+
+.exercise-detail-page .timer-action {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: inherit;
+}
+
+/* Plain START: only the word START */
+
+.exercise-detail-page .timer-button:not(.circle) .timer-number {
+    display: none;
+}
+
+.exercise-detail-page .timer-button:not(.circle) .timer-content {
+    display: flex;
+    flex-direction: row;
+    color: #101211;
+}
+
+.exercise-detail-page .timer-button:not(.circle) .timer-action {
+    font-size: 13px;
+}
+
+.exercise-detail-page .timer-note {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 17px;
+    line-height: 1.6;
+}
+
+/* WORKOUT SETTINGS */
+
+.exercise-detail-page .section-heading {
+    margin: 34px 0 13px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.exercise-detail-page .settings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+}
+
+.exercise-detail-page .setting {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 13px;
+    min-height: 91px;
+}
+
+.exercise-detail-page .setting-label {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.exercise-detail-page .setting-value {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.exercise-detail-page .setting-value strong {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.exercise-detail-page .unit-toggle {
+    display: flex;
+    background: #141714;
+    padding: 3px;
+    border-radius: 4px;
+    gap: 2px;
+}
+
+.exercise-detail-page .unit-toggle button {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.exercise-detail-page .unit-toggle button.active {
+    background: var(--accent);
+    color: #101211;
+}
+
+.exercise-detail-page .stepper {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.exercise-detail-page .stepper button {
+    width: 27px;
+    height: 27px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--ivory);
+    background: var(--surface-light);
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.exercise-detail-page .stepper strong {
+    min-width: 20px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+.exercise-detail-page .footer {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.exercise-detail-page .footer-logo {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.exercise-detail-page .footer p {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* LOADING AND ERROR */
+
+.exercise-detail-page .detail-loading,
+.exercise-detail-page .detail-error {
+    padding: 50px 15px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* EXERCISE CARD ACCESSIBILITY */
+
+.motion-exercise-card[role="button"] {
+    cursor: pointer;
+}
+
+.motion-exercise-card[role="button"]:focus-visible {
+    outline: 2px solid var(--green-light);
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 380px) {
+
+    .exercise-detail-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .exercise-detail-page .setting {
+        padding: 11px;
+    }
+
+}
