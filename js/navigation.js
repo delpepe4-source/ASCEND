@@ -48,7 +48,7 @@ const NavigationModule = (() => {
 
         window.scrollTo({
             top: 0,
-            behavior: "instant"
+            behavior: "auto"
         });
 
     }
@@ -99,4 +99,3 @@ const NavigationModule = (() => {
     };
 
 })();
-
