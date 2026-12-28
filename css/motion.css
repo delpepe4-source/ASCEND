@@ -413,6 +413,7 @@
     position: relative;
     min-width: 0;
     overflow: hidden;
+    border: 0;
     border-radius: 5px;
     background: var(--surface);
     color: var(--ivory);
