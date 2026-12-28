@@ -385,10 +385,13 @@
     opacity: .8;
 }
 
-.motion-workouts-search:focus-visible,
+.motion-workouts-search:focus-visible {
+    outline: none;
+}
+
 .motion-browser-search:focus-within {
-    outline: 2px solid var(--green-light);
-    outline-offset: 3px;
+    outline: none;
+    box-shadow: none;
 }
 
 /* CATEGORY SECTION */
@@ -608,7 +611,9 @@
 }
 
 .motion-browser-filter select:focus {
-    border-color: var(--green-light);
+    border-color: var(--line);
+    outline: none;
+    box-shadow: none;
 }
 
 /* EXERCISE RESULTS HEADER */
@@ -722,11 +727,14 @@
 
 /* ACCESSIBILITY */
 
-.motion-workouts-page button:focus-visible,
+.motion-workouts-page button:focus-visible {
+    outline: none;
+}
+
 .motion-workouts-page input:focus-visible,
 .motion-workouts-page select:focus-visible {
-    outline: 2px solid var(--green-light);
-    outline-offset: 3px;
+    outline: none;
+    box-shadow: none;
 }
 
 /* RESPONSIVE */
