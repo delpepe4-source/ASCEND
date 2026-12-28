@@ -1,1 +1,94 @@
 
+/* =====================================
+   GLOBAL: DESIGN TOKENS
+===================================== */
+
+:root {
+    --bg: #101211;
+    --surface: #191d1a;
+    --surface-raised: #242824;
+
+    --ivory: #f5f4ee;
+    --muted: #c4c7c0;
+    --muted-soft: #aeb5ab;
+
+    --green: #758c78;
+    --green-light: #a7b5a8;
+
+    --line: rgba(255, 255, 255, 0.12);
+
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --page-width: 620px;
+}
+
+/* =====================================
+   GLOBAL: RESET
+===================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    min-height: 100%;
+    background: var(--bg);
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ivory);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    color: inherit;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--green-light);
+    outline-offset: 4px;
+}
+
+img {
+    max-width: 100%;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* =====================================
+   GLOBAL: APP STRUCTURE
+===================================== */
+
+#app {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.screen {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.page {
+    width: 100%;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 28px 22px 30px;
+}
+
