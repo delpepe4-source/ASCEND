@@ -295,9 +295,6 @@
     line-height: 1;
     cursor: pointer;
 }
-.motion-workouts-back:hover {
-    border-color: var(--green-light);
-}
 
 .motion-workouts-eyebrow {
     margin-bottom: 0;
