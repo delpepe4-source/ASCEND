@@ -1,4 +1,7 @@
-const ExerciseInstructions = {
+window.ExerciseInstructions = window.ExerciseInstructions || {};
+
+window.ExerciseInstructions.conditioning = {
+
   "ab-wheel-rollout": {
     startingPosition: [
       "1. Kneel on an exercise mat with your knees hip-width apart and the ab wheel positioned directly in front of you.",
