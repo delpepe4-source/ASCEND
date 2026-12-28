@@ -1,1 +1,15 @@
 
+/* =====================================
+   ASCEND: SHARED STYLESHEET ENTRY
+===================================== */
+
+@import url("css/global.css");
+@import url("css/components.css");
+@import url("css/responsive.css");
+
+/* =====================================
+   SCREEN STYLES
+===================================== */
+
+@import url("css/home.css");
+
