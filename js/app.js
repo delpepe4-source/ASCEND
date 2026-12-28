@@ -1,5 +1,3 @@
-
-
 /* =====================================
    ASCEND: APPLICATION INITIALIZATION
 ===================================== */
@@ -18,6 +16,7 @@ const App = (() => {
 
         NavigationModule.init();
         HomeModule.init();
+        MotionModule.init();
 
         isInitialized = true;
 
