@@ -5,7 +5,6 @@
 
 @import url("css/global.css");
 @import url("css/components.css");
-@import url("css/responsive.css");
 
 /* =====================================
    SCREEN STYLES
@@ -13,3 +12,9 @@
 
 @import url("css/home.css");
 
+/* =====================================
+   RESPONSIVE STYLES
+   Always load responsive rules last.
+===================================== */
+
+@import url("css/responsive.css");
