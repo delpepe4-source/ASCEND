@@ -318,12 +318,12 @@ async function renderExerciseBrowser(initialQuery = "") {
         <div class="motion-browser-search">
             <span class="motion-search-icon" aria-hidden="true">⌕</span>
             <input
-                id="motionExerciseSearch"
-                type="search"
-                placeholder="Search exercises..."
-                aria-label="Search exercises"
-                autocomplete="off"
-                value="${escapeHTML(initialQuery)}"
+    id="motionExerciseSearch"
+    type="text"
+    placeholder="Search exercises..."
+    aria-label="Search exercises"
+    autocomplete="off"
+    value="${escapeHTML(initialQuery)}"
             >
         </div>
 
