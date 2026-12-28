@@ -90,27 +90,35 @@ const MotionModule = (() => {
 
     function handleMotionAction(event) {
 
-        const actionElement = event.target.closest("[data-motion-action]");
+    const actionElement = event.target.closest("[data-motion-action]");
 
-        if (!actionElement || !motionScreen.contains(actionElement)) {
-            return;
-        }
-
-        const action = actionElement.dataset.motionAction;
-
-        if (action === "open-workouts") {
-            openWorkouts();
-        }
-
-        if (action === "back-to-motion") {
-            showMotionDashboard();
-        }
-
-        if (action === "open-category") {
-            openCategory(actionElement.dataset.categoryId);
-        }
-
+    if (!actionElement || !motionScreen.contains(actionElement)) {
+        return;
     }
+
+    const action = actionElement.dataset.motionAction;
+
+    if (action === "open-workouts") {
+        openWorkouts();
+        return;
+    }
+
+    if (action === "back-to-motion") {
+        showMotionDashboard();
+        return;
+    }
+
+    if (action === "open-category") {
+        openCategory(actionElement.dataset.categoryId);
+        return;
+    }
+
+    if (action === "open-exercise-browser") {
+        renderExerciseBrowser();
+        return;
+    }
+
+}
 
     /* =====================================
        MOTION: VIEW NAVIGATION
@@ -145,106 +153,7 @@ const MotionModule = (() => {
     /* =====================================
        MOTION: WORKOUTS LANDING SCREEN
     ====================================== */
-
-    
-function renderWorkoutsHome() {
-
-    const categoryImages = {
-        upperBody:
-            "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=85",
-
-        lowerBody:
-            "https://www.anvilfitness.de/cdn/shop/files/Download_8.png?v=1773346270&width=1500",
-
-        core:
-            "https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=400&q=85",
-
-        flexibility:
-            "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=85",
-
-        conditioning:
-            "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=400&q=85",
-
-        warmUps:
-            "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&q=85"
-    };
-
-    const featuredCategory = categories.find(
-        category => category.id === "fullBody"
-    );
-
-    const otherCategories = categories.filter(
-        category => category.id !== "fullBody"
-    );
-
-    workoutsView.innerHTML = `
-
-        <header class="motion-workouts-header">
-
-            <button
-                class="motion-back-button motion-workouts-back"
-                type="button"
-                data-motion-action="back-to-motion"
-                aria-label="Back to Motion"
-            >
-                ← <span>Back to Motion</span>
-            </button>
-
-            <div class="motion-workouts-eyebrow">
-                ASCEND / MOTION
-            </div>
-
-            <h1>Find your movement.</h1>
-
-            <p class="motion-workouts-subtitle">
-                Explore different ways to build strength and move better.
-            </p>
-
-        </header>
-
-        <label class="motion-workouts-search">
-
-            <span class="motion-search-icon" aria-hidden="true">⌕</span>
-
-            <input
-                type="search"
-                id="motionCategorySearch"
-                placeholder="Search movements..."
-                aria-label="Search workout categories"
-                autocomplete="off"
-            >
-
-        </label>
-
-        <section class="motion-category-section">
-
-            <div class="motion-section-heading">
-                EXPLORE CATEGORIES
-            </div>
-
-            <button
-                class="motion-category-card motion-featured-card"
-                type="button"
-                data-motion-action="open-category"
-                data-category-id="${featuredCategory.id}"
-            >
-
-                <img
-                    class="motion-featured-image"
-                    src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=85"
-                    alt="Athlete training in the gym"
-                    loading="eager"
-                >
-
-                <span class="motion-featured-content">
-
-                    <span class="motion-card-kicker">
-                        01 / TRAINING
-                    </span>
-
-                    <span class="motion-category-name">
-                        ${featuredCategory.name}
-                    </span>
+   
 function renderWorkoutsHome() {
 
     const categoryImages = {
