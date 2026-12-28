@@ -3804,5 +3804,1901 @@ const ExerciseInstructions = {
       "2. Begin with a partial range of motion or use assistance if the full exercise is too difficult.",
       "3. Avoid hyperextending your lower back or dropping into the bottom position."
     ]
+};
+
+  "glute-squeeze": {
+    startingPosition: [
+      "1. Stand upright with your feet about hip-width apart.",
+      "2. Keep your knees relaxed and your spine neutral.",
+      "3. Let your arms rest naturally at your sides."
+    ],
+    execution: [
+      "1. Brace your abdomen gently without holding your breath.",
+      "2. Squeeze both glutes firmly.",
+      "3. Hold the contraction while keeping your hips level.",
+      "4. Avoid arching your lower back or pushing your hips forward.",
+      "5. Release slowly and repeat."
+    ],
+    breathing: [
+      "1. Exhale as you squeeze your glutes.",
+      "2. Inhale as you release the contraction."
+    ],
+    safetyTips: [
+      "1. Keep your knees relaxed rather than locked.",
+      "2. Avoid leaning backward during the squeeze.",
+      "3. Use controlled contractions without bouncing."
+    ]
+  },
+
+  "goblet-squat": {
+    startingPosition: [
+      "1. Stand with your feet slightly wider than hip-width apart.",
+      "2. Hold a dumbbell or kettlebell vertically against your chest.",
+      "3. Keep your elbows pointed down, chest lifted, and core braced."
+    ],
+    execution: [
+      "1. Push your hips backward and begin bending your knees.",
+      "2. Lower your body between your thighs while keeping the weight close to your chest.",
+      "3. Keep your heels grounded and knees tracking in line with your toes.",
+      "4. Descend as far as you can while maintaining a neutral spine.",
+      "5. Push through your feet and return to standing."
+    ],
+    breathing: [
+      "1. Inhale as you lower into the squat.",
+      "2. Exhale as you push back to standing."
+    ],
+    safetyTips: [
+      "1. Avoid rounding your lower back at the bottom.",
+      "2. Do not allow your knees to collapse inward.",
+      "3. Choose a weight that allows controlled movement."
+    ]
+  },
+
+  "good-morning": {
+    startingPosition: [
+      "1. Stand with your feet hip-width apart.",
+      "2. Place your hands behind your head or across your chest, or position a suitable barbell across your upper back.",
+      "3. Soften your knees, brace your core, and maintain a neutral spine."
+    ],
+    execution: [
+      "1. Push your hips backward while keeping your chest open.",
+      "2. Lower your torso by hinging at the hips.",
+      "3. Keep your back neutral and your weight balanced through your feet.",
+      "4. Stop when you feel a strong hamstring stretch without rounding your back.",
+      "5. Drive your hips forward and return to standing."
+    ],
+    breathing: [
+      "1. Inhale as you hinge forward.",
+      "2. Exhale as you extend your hips to stand."
+    ],
+    safetyTips: [
+      "1. Keep the movement focused on the hip hinge, not the lower back.",
+      "2. Avoid excessive knee bending.",
+      "3. Start with bodyweight or a very light load."
+    ]
+  },
+
+  "hack-squat": {
+    startingPosition: [
+      "1. Position your back and shoulders firmly against the machine pads.",
+      "2. Place your feet shoulder-width apart on the platform.",
+      "3. Release the safety handles while keeping your knees slightly bent."
+    ],
+    execution: [
+      "1. Brace your core and begin bending your knees.",
+      "2. Lower the sled slowly while keeping your back against the pad.",
+      "3. Keep your knees tracking in line with your toes.",
+      "4. Descend to a comfortable depth without your hips lifting from the pad.",
+      "5. Push through your feet to extend your legs without locking your knees."
+    ],
+    breathing: [
+      "1. Inhale as you lower the sled.",
+      "2. Exhale as you press the sled upward."
+    ],
+    safetyTips: [
+      "1. Check that the safety stops are properly set.",
+      "2. Do not allow your knees to collapse inward.",
+      "3. Avoid locking your knees at the top."
+    ]
+  },
+
+  "hammer-curls": {
+    startingPosition: [
+      "1. Stand upright with a dumbbell in each hand.",
+      "2. Hold the dumbbells with your palms facing inward.",
+      "3. Keep your elbows close to your torso and shoulders relaxed."
+    ],
+    execution: [
+      "1. Brace your core and keep your upper arms still.",
+      "2. Curl both dumbbells upward by bending your elbows.",
+      "3. Maintain a neutral grip with your palms facing each other.",
+      "4. Squeeze your biceps and forearms briefly at the top.",
+      "5. Lower the dumbbells slowly until your arms are extended."
+    ],
+    breathing: [
+      "1. Exhale as you curl the dumbbells upward.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Avoid swinging your torso to lift the weights.",
+      "2. Keep your wrists straight throughout the movement.",
+      "3. Use a weight that allows a controlled lowering phase."
+    ]
+  },
+
+  "hamstring-walkout": {
+    startingPosition: [
+      "1. Lie on your back with your knees bent and feet flat on the floor.",
+      "2. Position your feet about hip-width apart.",
+      "3. Lift your hips into a glute bridge and brace your abdomen."
+    ],
+    execution: [
+      "1. Keep your hips elevated and begin taking small steps forward with your feet.",
+      "2. Move one foot at a time while maintaining a stable pelvis.",
+      "3. Continue walking your feet forward until your legs are nearly straight or your form begins to change.",
+      "4. Pause briefly while keeping your hips lifted.",
+      "5. Walk your feet back toward your body and lower your hips with control."
+    ],
+    breathing: [
+      "1. Breathe steadily as you walk your feet outward.",
+      "2. Exhale gently as you walk your feet back."
+    ],
+    safetyTips: [
+      "1. Avoid letting your hips drop toward the floor.",
+      "2. Use short steps if the full range is too difficult.",
+      "3. Stop if you feel sharp pain or cramping."
+    ]
+  },
+
+  "handstand-push-up": {
+    startingPosition: [
+      "1. Position yourself in a stable handstand against a wall or with appropriate assistance.",
+      "2. Place your hands slightly wider than shoulder-width apart.",
+      "3. Brace your core and keep your body aligned before beginning."
+    ],
+    execution: [
+      "1. Bend your elbows slowly to lower your head toward the floor or a padded target.",
+      "2. Keep your forearms controlled and avoid allowing your elbows to flare excessively.",
+      "3. Lower only as far as your shoulder mobility and control allow.",
+      "4. Press firmly through your palms to extend your elbows.",
+      "5. Return to the supported handstand position without losing alignment."
+    ],
+    breathing: [
+      "1. Inhale as you lower your body.",
+      "2. Exhale as you press upward."
+    ],
+    safetyTips: [
+      "1. Learn the movement with wall support and adequate supervision.",
+      "2. Use padding and ensure the surrounding area is clear.",
+      "3. Do not attempt the movement if you cannot hold a stable handstand."
+    ]
+  },
+
+  "hang-clean": {
+    startingPosition: [
+      "1. Stand with your feet about hip-width apart and hold a barbell at thigh level.",
+      "2. Use a shoulder-width grip with your arms straight.",
+      "3. Bend your knees slightly, hinge your hips backward, and brace your core."
+    ],
+    execution: [
+      "1. Lower the bar to your upper thighs or just above your knees while maintaining a neutral back.",
+      "2. Drive forcefully through your feet and extend your hips, knees, and ankles.",
+      "3. Shrug your shoulders and guide the bar upward close to your body.",
+      "4. Quickly rotate your elbows underneath the bar and catch it across your front shoulders.",
+      "5. Stand tall, then lower the bar safely to the starting position."
+    ],
+    breathing: [
+      "1. Inhale and brace before initiating the lift.",
+      "2. Exhale after completing the catch and stabilizing the weight."
+    ],
+    safetyTips: [
+      "1. Learn the clean technique with a qualified coach before adding heavy weight.",
+      "2. Keep the bar close to your body throughout the pull.",
+      "3. Do not catch the bar with relaxed wrists or unstable shoulders."
+    ]
+  },
+
+  "hanging-knee-raise": {
+    startingPosition: [
+      "1. Grip a pull-up bar with your hands slightly wider than shoulder-width apart.",
+      "2. Hang with your arms extended and shoulders engaged.",
+      "3. Keep your legs together and brace your abdominal muscles."
+    ],
+    execution: [
+      "1. Tighten your core to prevent excessive swinging.",
+      "2. Bend your knees and lift them toward your chest.",
+      "3. Curl your pelvis slightly upward to increase abdominal engagement.",
+      "4. Pause briefly at the top without swinging your body.",
+      "5. Lower your knees slowly until your legs return to the hanging position."
+    ],
+    breathing: [
+      "1. Exhale as you raise your knees.",
+      "2. Inhale as you lower your legs."
+    ],
+    safetyTips: [
+      "1. Avoid swinging or using momentum to lift your knees.",
+      "2. Keep your shoulders engaged rather than hanging passively.",
+      "3. Use a secure bar and grip."
+    ]
+  },
+
+  "hanging-leg-raise": {
+    startingPosition: [
+      "1. Grip a secure pull-up bar with your hands slightly wider than shoulder-width apart.",
+      "2. Hang with your arms extended and shoulders engaged.",
+      "3. Keep your legs together, knees straight, and core braced."
+    ],
+    execution: [
+      "1. Stabilize your body and eliminate any swinging.",
+      "2. Raise your straight legs forward by flexing your hips.",
+      "3. Continue lifting until your legs reach a comfortable height, ideally near hip level or higher.",
+      "4. Pause briefly while maintaining abdominal tension.",
+      "5. Lower your legs slowly to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you raise your legs.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Avoid using momentum or swinging your legs.",
+      "2. Bend your knees slightly if straight-leg raises are too difficult.",
+      "3. Stop if you experience shoulder or lower-back pain."
+    ]
+  },
+
+  "heel-taps": {
+    startingPosition: [
+      "1. Lie on your back with your knees bent and feet flat on the floor.",
+      "2. Position your arms alongside your body.",
+      "3. Lift your shoulders slightly and brace your abdomen."
+    ],
+    execution: [
+      "1. Keep your lower back gently pressed toward the floor.",
+      "2. Bend sideways to reach your right heel with your right hand.",
+      "3. Return toward the center without dropping your shoulders.",
+      "4. Reach your left heel with your left hand.",
+      "5. Alternate sides with controlled movements."
+    ],
+    breathing: [
+      "1. Exhale as you reach toward each heel.",
+      "2. Inhale as you return toward the center."
+    ],
+    safetyTips: [
+      "1. Avoid pulling your neck forward.",
+      "2. Keep your shoulders lifted only as high as comfortable.",
+      "3. Maintain abdominal tension throughout the exercise."
+    ]
+  },
+
+  "high-knees": {
+    startingPosition: [
+      "1. Stand upright with your feet about hip-width apart.",
+      "2. Bend your elbows and position your arms at your sides.",
+      "3. Brace your core and look straight ahead."
+    ],
+    execution: [
+      "1. Lift your right knee toward hip height while driving your left arm forward.",
+      "2. Lower your right foot and immediately lift your left knee.",
+      "3. Alternate legs in a running motion.",
+      "4. Keep your torso upright and land softly on the balls of your feet.",
+      "5. Maintain a steady rhythm and increase speed only while preserving control."
+    ],
+    breathing: [
+      "1. Breathe rhythmically throughout the movement.",
+      "2. Avoid holding your breath as the pace increases."
+    ],
+    safetyTips: [
+      "1. Keep your knees and ankles aligned when landing.",
+      "2. Use a slower marching version if needed.",
+      "3. Exercise on a stable, non-slip surface."
+    ]
+  },
+
+  "hindu-push-up": {
+    startingPosition: [
+      "1. Begin in a downward-dog position with your hands slightly wider than shoulder-width apart.",
+      "2. Raise your hips and straighten your arms while keeping your feet grounded.",
+      "3. Brace your core and position your head between your arms."
+    ],
+    execution: [
+      "1. Bend your elbows and lower your chest forward toward the floor.",
+      "2. Sweep your chest forward between your hands in a smooth arc.",
+      "3. Extend your arms as your chest rises and your hips lower toward the floor.",
+      "4. Lift your chest into a comfortable upward-facing position without forcing your lower back.",
+      "5. Reverse the movement by pushing your hips backward into the starting position."
+    ],
+    breathing: [
+      "1. Inhale as you sweep your chest forward and upward.",
+      "2. Exhale as you push your hips back."
+    ],
+    safetyTips: [
+      "1. Move smoothly rather than dropping heavily through your shoulders.",
+      "2. Avoid forcing your lower back into excessive extension.",
+      "3. Reduce the range if your wrists or shoulders feel uncomfortable."
+    ]
+  },
+
+  "hindu-squat": {
+    startingPosition: [
+      "1. Stand with your feet about shoulder-width apart.",
+      "2. Keep your arms relaxed in front of your body.",
+      "3. Maintain an upright chest and brace your core."
+    ],
+    execution: [
+      "1. Begin bending your knees and lowering your hips into a squat.",
+      "2. Allow your heels to lift naturally if using the traditional Hindu squat style.",
+      "3. Sweep your arms backward as you descend in a controlled motion.",
+      "4. Drive through your feet and extend your legs while sweeping your arms forward and upward.",
+      "5. Return to standing smoothly and repeat."
+    ],
+    breathing: [
+      "1. Inhale as you lower into the squat.",
+      "2. Exhale as you rise to standing."
+    ],
+    safetyTips: [
+      "1. Use a comfortable depth that suits your ankle and knee mobility.",
+      "2. Avoid dropping rapidly into the bottom position.",
+      "3. Stop if you feel knee or ankle pain."
+    ]
+  },
+
+  "hip-abduction-machine": {
+    startingPosition: [
+      "1. Sit on the machine with your back supported against the pad.",
+      "2. Place your outer thighs against the resistance pads.",
+      "3. Adjust the seat and starting width so your hips and knees feel comfortable."
+    ],
+    execution: [
+      "1. Hold the handles and brace your core.",
+      "2. Push your thighs outward against the pads.",
+      "3. Continue until you reach a comfortable range without shifting your torso.",
+      "4. Hold the outward position briefly while squeezing your glutes.",
+      "5. Return your legs inward slowly without letting the weight stack slam."
+    ],
+    breathing: [
+      "1. Exhale as you push your thighs outward.",
+      "2. Inhale as you return to the starting position."
+    ],
+    safetyTips: [
+      "1. Adjust the machine to avoid uncomfortable hip positioning.",
+      "2. Do not bounce or force your legs beyond your mobility.",
+      "3. Use controlled resistance rather than excessive weight."
+    ]
+  },
+
+  "hip-adduction-machine": {
+    startingPosition: [
+      "1. Sit with your back supported against the machine pad.",
+      "2. Position your inner thighs against the resistance pads.",
+      "3. Adjust the starting width to a comfortable stretch and hold the handles."
+    ],
+    execution: [
+      "1. Brace your core and keep your upper body still.",
+      "2. Squeeze your thighs inward against the resistance.",
+      "3. Bring your legs together smoothly without jerking the machine.",
+      "4. Pause briefly while maintaining the contraction.",
+      "5. Slowly allow your legs to return to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you bring your thighs together.",
+      "2. Inhale as you open your legs."
+    ],
+    safetyTips: [
+      "1. Avoid forcing your hips into an excessive starting stretch.",
+      "2. Keep your back supported throughout the movement.",
+      "3. Use a load that allows smooth, controlled repetitions."
+    ]
+  },
+
+  "hip-thrust-machine": {
+    startingPosition: [
+      "1. Sit in the machine with your upper back supported by the back pad.",
+      "2. Position your feet flat on the platform about hip-width apart.",
+      "3. Place the hip pad securely across your pelvis and brace your core."
+    ],
+    execution: [
+      "1. Press through your feet to extend your hips.",
+      "2. Raise the platform until your torso and thighs form a straight line.",
+      "3. Keep your chin slightly tucked and avoid arching your lower back.",
+      "4. Squeeze your glutes briefly at the top.",
+      "5. Lower the weight slowly until your hips return to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you drive your hips upward.",
+      "2. Inhale as you lower the weight."
+    ],
+    safetyTips: [
+      "1. Ensure the hip pad is positioned securely and comfortably.",
+      "2. Avoid overextending your lower back at the top.",
+      "3. Keep your feet planted and knees aligned with your toes."
+    ]
+  },
+
+  "hip-thrusts": {
+    startingPosition: [
+      "1. Sit on the floor with your upper back against a stable bench.",
+      "2. Bend your knees and place your feet flat about hip-width apart.",
+      "3. Position your arms across your chest or on the bench and brace your core."
+    ],
+    execution: [
+      "1. Press through your heels to lift your hips.",
+      "2. Raise your pelvis until your torso is roughly parallel to the floor.",
+      "3. Keep your ribs down and avoid arching your lower back.",
+      "4. Squeeze your glutes at the top for a brief pause.",
+      "5. Lower your hips slowly until they approach the floor."
+    ],
+    breathing: [
+      "1. Exhale as you raise your hips.",
+      "2. Inhale as you lower your hips."
+    ],
+    safetyTips: [
+      "1. Use a stable bench that will not slide.",
+      "2. Keep your knees tracking over your feet.",
+      "3. Avoid pushing into excessive lower-back extension."
+    ]
+  },
+
+  "hollow-body-hold": {
+    startingPosition: [
+      "1. Lie on your back with your arms extended overhead.",
+      "2. Bend your knees and bring them toward your chest.",
+      "3. Press your lower back gently into the floor and brace your abdomen."
+    ],
+    execution: [
+      "1. Lift your shoulders and upper back slightly off the floor.",
+      "2. Extend your legs forward while keeping your lower back pressed down.",
+      "3. Straighten your arms overhead if you can maintain your back position.",
+      "4. Hold the hollow position while keeping your abdomen contracted.",
+      "5. Bend your knees and relax slowly to finish the hold."
+    ],
+    breathing: [
+      "1. Take controlled, shallow breaths while holding the position.",
+      "2. Exhale gently without allowing your lower back to lift."
+    ],
+    safetyTips: [
+      "1. Bend your knees or raise your legs higher if your back arches.",
+      "2. Avoid holding your breath.",
+      "3. Stop if you feel lower-back discomfort."
+    ]
+  },
+
+  "hollow-body-rock": {
+    startingPosition: [
+      "1. Lie on your back with your arms extended overhead.",
+      "2. Straighten your legs and press your lower back into the floor.",
+      "3. Lift your shoulders and legs into a hollow-body position."
+    ],
+    execution: [
+      "1. Brace your abdomen to maintain a curved, rigid body shape.",
+      "2. Gently rock your body backward onto your upper back.",
+      "3. Use controlled abdominal tension to rock forward toward your hips.",
+      "4. Keep your arms, legs, and torso moving together as one unit.",
+      "5. Continue with small, smooth rocks without losing your hollow position."
+    ],
+    breathing: [
+      "1. Breathe steadily during each rocking movement.",
+      "2. Exhale gently while maintaining abdominal tension."
+    ],
+    safetyTips: [
+      "1. Keep your lower back from arching away from the floor.",
+      "2. Use a bent-knee variation if the full position is too difficult.",
+      "3. Stop if you experience back or neck discomfort."
+    ]
+  },
+
+  "horizontal-cable-twist": {
+    startingPosition: [
+      "1. Set a cable pulley around chest height and attach a suitable handle.",
+      "2. Stand sideways to the machine with feet shoulder-width apart.",
+      "3. Hold the handle with both hands in front of your chest and brace your core."
+    ],
+    execution: [
+      "1. Keep your arms extended or slightly bent in front of your torso.",
+      "2. Rotate your upper body away from the machine in a controlled motion.",
+      "3. Keep your hips stable and avoid twisting through your lower back.",
+      "4. Pause briefly at the end of the rotation.",
+      "5. Return slowly to the starting position and complete the other side."
+    ],
+    breathing: [
+      "1. Exhale as you rotate away from the machine.",
+      "2. Inhale as you return to the starting position."
+    ],
+    safetyTips: [
+      "1. Keep your hips stable and rotate through your upper torso.",
+      "2. Avoid using momentum to move the cable.",
+      "3. Choose a resistance that allows controlled rotation."
+    ]
+  },
+
+  "inchworm": {
+    startingPosition: [
+      "1. Stand upright with your feet about hip-width apart.",
+      "2. Keep your knees slightly relaxed and arms at your sides.",
+      "3. Brace your core and prepare to hinge forward."
+    ],
+    execution: [
+      "1. Hinge at your hips and place both hands on the floor in front of your feet.",
+      "2. Walk your hands forward one at a time until you reach a high-plank position.",
+      "3. Keep your body aligned from head to heels and brace your abdomen.",
+      "4. Walk your hands backward toward your feet using small controlled steps.",
+      "5. Lift your torso and return to standing."
+    ],
+    breathing: [
+      "1. Inhale as you walk your hands forward.",
+      "2. Exhale as you walk your hands back and stand."
+    ],
+    safetyTips: [
+      "1. Bend your knees as needed to reach the floor comfortably.",
+      "2. Avoid allowing your hips to sag in the plank position.",
+      "3. Move slowly if your hamstrings or wrists feel tight."
+    ]
+  },
+
+  "incline-bench-press": {
+    startingPosition: [
+      "1. Set the bench to a moderate incline and lie with your eyes beneath the bar.",
+      "2. Grip the bar slightly wider than shoulder-width apart.",
+      "3. Plant your feet firmly, retract your shoulder blades, and unrack the bar."
+    ],
+    execution: [
+      "1. Hold the bar above your upper chest with your elbows extended.",
+      "2. Lower the bar slowly toward your upper chest.",
+      "3. Keep your wrists stacked over your forearms and elbows at a comfortable angle.",
+      "4. Pause briefly near your chest without bouncing the bar.",
+      "5. Press the bar upward until your arms are extended without aggressively locking your elbows."
+    ],
+    breathing: [
+      "1. Inhale as you lower the bar.",
+      "2. Exhale as you press the bar upward."
+    ],
+    safetyTips: [
+      "1. Use a spotter or properly adjusted safety arms.",
+      "2. Keep your feet planted and shoulder blades stable.",
+      "3. Do not bounce the bar off your chest."
+    ]
+  },
+
+  "incline-dumbbell-curl": {
+    startingPosition: [
+      "1. Set an adjustable bench to a moderate incline.",
+      "2. Sit back with a dumbbell in each hand and let your arms hang naturally.",
+      "3. Keep your palms facing forward or slightly inward and shoulders relaxed."
+    ],
+    execution: [
+      "1. Keep your upper arms positioned slightly behind your torso.",
+      "2. Curl the dumbbells upward by bending your elbows.",
+      "3. Avoid moving your shoulders forward to assist the lift.",
+      "4. Squeeze your biceps briefly near the top.",
+      "5. Lower the dumbbells slowly until your arms are extended."
+    ],
+    breathing: [
+      "1. Exhale as you curl the dumbbells upward.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Avoid stretching your shoulders beyond a comfortable range.",
+      "2. Keep your upper arms stable throughout the curl.",
+      "3. Use light enough weights to prevent swinging."
+    ]
+  },
+
+  "incline-dumbbell-fly": {
+    startingPosition: [
+      "1. Set an adjustable bench to a moderate incline and lie back.",
+      "2. Hold a dumbbell in each hand above your upper chest.",
+      "3. Keep a slight bend in your elbows and palms facing each other."
+    ],
+    execution: [
+      "1. Stabilize your shoulders and brace your core.",
+      "2. Open your arms outward in a wide arc while maintaining the elbow bend.",
+      "3. Lower the dumbbells until you feel a comfortable stretch across your chest.",
+      "4. Bring your arms back together using a controlled hugging motion.",
+      "5. Finish with the dumbbells above your chest without forcefully clashing them together."
+    ],
+    breathing: [
+      "1. Inhale as you lower the dumbbells outward.",
+      "2. Exhale as you bring the dumbbells together."
+    ],
+    safetyTips: [
+      "1. Use lighter weights than you would for a press.",
+      "2. Avoid lowering your arms beyond a comfortable shoulder range.",
+      "3. Keep a slight bend in your elbows throughout."
+    ]
+  },
+
+  "incline-dumbbell-press": {
+    startingPosition: [
+      "1. Set a bench to a moderate incline and sit with a dumbbell in each hand.",
+      "2. Bring the dumbbells to shoulder level and lean back against the pad.",
+      "3. Plant your feet firmly and brace your core."
+    ],
+    execution: [
+      "1. Position the dumbbells beside your upper chest with your wrists stacked over your elbows.",
+      "2. Press both dumbbells upward in a controlled path.",
+      "3. Keep your shoulder blades supported against the bench.",
+      "4. Stop just before aggressively locking your elbows.",
+      "5. Lower the dumbbells slowly back to shoulder level."
+    ],
+    breathing: [
+      "1. Exhale as you press the dumbbells upward.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Avoid allowing your elbows to flare excessively.",
+      "2. Keep your feet firmly planted throughout the set.",
+      "3. Choose weights you can lower safely without assistance."
+    ]
+  },
+
+  "incline-push-up": {
+    startingPosition: [
+      "1. Place your hands on a stable elevated surface slightly wider than shoulder-width apart.",
+      "2. Step your feet backward until your body forms a straight line.",
+      "3. Brace your core and keep your shoulders positioned above your hands."
+    ],
+    execution: [
+      "1. Bend your elbows and lower your chest toward the elevated surface.",
+      "2. Keep your elbows at a comfortable angle rather than flaring them straight outward.",
+      "3. Lower until your chest approaches the surface without losing body alignment.",
+      "4. Press through your palms to extend your arms.",
+      "5. Return to the starting position while keeping your hips and shoulders moving together."
+    ],
+    breathing: [
+      "1. Inhale as you lower your chest.",
+      "2. Exhale as you push away from the surface."
+    ],
+    safetyTips: [
+      "1. Use a stable surface that cannot slide or tip.",
+      "2. Avoid sagging your hips or raising your buttocks excessively.",
+      "3. Adjust the surface height to match your strength level."
+    ]
+  },
+
+  "inverted-row": {
+    startingPosition: [
+      "1. Position yourself beneath a secure horizontal bar or suspension trainer.",
+      "2. Grip the bar slightly wider than shoulder-width apart.",
+      "3. Extend your legs and align your body from head to heels."
+    ],
+    execution: [
+      "1. Brace your core and pull your shoulder blades back.",
+      "2. Bend your elbows to draw your chest toward the bar.",
+      "3. Keep your body straight without allowing your hips to sag.",
+      "4. Pause briefly when your chest approaches the bar.",
+      "5. Lower yourself slowly until your arms are extended."
+    ],
+    breathing: [
+      "1. Exhale as you pull your chest toward the bar.",
+      "2. Inhale as you lower your body."
+    ],
+    safetyTips: [
+      "1. Confirm that the bar or suspension equipment is securely anchored.",
+      "2. Avoid jerking your body to complete the pull.",
+      "3. Bend your knees to make the movement easier if necessary."
+    ]
+  },
+
+  "jump-lunge": {
+    startingPosition: [
+      "1. Stand upright with your feet hip-width apart.",
+      "2. Step one foot forward and lower into a split-lunge position.",
+      "3. Keep your torso upright, core braced, and both knees slightly bent."
+    ],
+    execution: [
+      "1. Lower into a controlled lunge with both knees bent.",
+      "2. Push forcefully through both feet to jump upward.",
+      "3. Switch your leg positions while airborne.",
+      "4. Land softly in the opposite lunge position with your knees slightly bent.",
+      "5. Stabilize your balance before repeating the jump."
+    ],
+    breathing: [
+      "1. Inhale as you lower into the lunge.",
+      "2. Exhale as you jump and switch legs."
+    ],
+    safetyTips: [
+      "1. Land softly and keep your knees aligned with your toes.",
+      "2. Use reverse lunges instead if jumping is uncomfortable.",
+      "3. Perform the exercise on a flat, non-slip surface."
+    ]
+  },
+
+  "jump-rope": {
+    startingPosition: [
+      "1. Hold one handle of the jump rope in each hand.",
+      "2. Position the rope behind your heels with your elbows close to your sides.",
+      "3. Stand tall with your feet together and knees slightly bent."
+    ],
+    execution: [
+      "1. Rotate the rope using small circular movements from your wrists.",
+      "2. Swing the rope overhead and toward your feet.",
+      "3. Make a small jump as the rope passes underneath.",
+      "4. Land softly on the balls of your feet with your knees relaxed.",
+      "5. Maintain a consistent rhythm while keeping your jumps low."
+    ],
+    breathing: [
+      "1. Breathe naturally and rhythmically while jumping.",
+      "2. Avoid holding your breath as the pace increases."
+    ],
+    safetyTips: [
+      "1. Use a rope length appropriate for your height.",
+      "2. Keep jumps low to reduce impact.",
+      "3. Choose a clear surface with enough overhead space."
+    ]
+  },
+
+  "jump-squat": {
+    startingPosition: [
+      "1. Stand with your feet about shoulder-width apart.",
+      "2. Keep your arms relaxed and your chest lifted.",
+      "3. Brace your core and maintain a neutral spine."
+    ],
+    execution: [
+      "1. Push your hips backward and lower into a squat.",
+      "2. Swing your arms naturally to prepare for the jump.",
+      "3. Drive through your feet and jump vertically.",
+      "4. Land softly with your knees bent and hips moving backward.",
+      "5. Stabilize your position before lowering into the next squat."
+    ],
+    breathing: [
+      "1. Inhale as you lower into the squat.",
+      "2. Exhale as you jump upward."
+    ],
+    safetyTips: [
+      "1. Keep your knees aligned with your toes during landing.",
+      "2. Avoid excessive jump height if you cannot land softly.",
+      "3. Use regular bodyweight squats if jumping causes discomfort."
+    ]
+  },
+
+  "jumping-jacks": {
+    startingPosition: [
+      "1. Stand upright with your feet together.",
+      "2. Let your arms rest at your sides.",
+      "3. Keep your knees slightly relaxed and core engaged."
+    ],
+    execution: [
+      "1. Jump your feet outward to a comfortable wide stance.",
+      "2. Simultaneously swing both arms overhead.",
+      "3. Jump your feet back together while bringing your arms down.",
+      "4. Land softly with your knees slightly bent.",
+      "5. Repeat the movement at a steady, controlled rhythm."
+    ],
+    breathing: [
+      "1. Breathe naturally throughout the jumping cycle.",
+      "2. Maintain steady breathing rather than holding your breath."
+    ],
+    safetyTips: [
+      "1. Keep your landings soft and controlled.",
+      "2. Use a step-out version if jumping is uncomfortable.",
+      "3. Avoid exercising on slippery or uneven surfaces."
+    ]
+  },
+
+  "kettlebell-clean": {
+    startingPosition: [
+      "1. Place a kettlebell between your feet and stand with a hip-width stance.",
+      "2. Hinge at your hips and grip the handle with one hand.",
+      "3. Keep your back neutral, knees slightly bent, and free arm extended for balance."
+    ],
+    execution: [
+      "1. Drive through your feet and extend your hips to move the kettlebell upward.",
+      "2. Keep the kettlebell close to your body as it rises.",
+      "3. Guide your hand around the handle so the kettlebell rotates gently around your wrist.",
+      "4. Catch the kettlebell in the rack position against your forearm and shoulder.",
+      "5. Stabilize the weight before lowering it safely between your legs."
+    ],
+    breathing: [
+      "1. Inhale and brace before initiating the clean.",
+      "2. Exhale as you receive and stabilize the kettlebell."
+    ],
+    safetyTips: [
+      "1. Learn the handle rotation with a light kettlebell first.",
+      "2. Avoid allowing the kettlebell to slam against your forearm.",
+      "3. Keep your wrist neutral in the rack position."
+    ]
+  },
+
+  "kettlebell-deadlift": {
+    startingPosition: [
+      "1. Place a kettlebell between your feet and stand with a hip-width stance.",
+      "2. Hinge at your hips and bend your knees to reach the handle.",
+      "3. Grip the handle firmly with both hands and keep your back neutral."
+    ],
+    execution: [
+      "1. Brace your core and keep your shoulders slightly ahead of the kettlebell.",
+      "2. Push through your feet and extend your hips and knees together.",
+      "3. Stand upright with the kettlebell hanging in front of your thighs.",
+      "4. Push your hips backward and bend your knees to lower the kettlebell.",
+      "5. Return it gently to the floor without rounding your back."
+    ],
+    breathing: [
+      "1. Inhale and brace before lifting the kettlebell.",
+      "2. Exhale as you stand and inhale as you lower it."
+    ],
+    safetyTips: [
+      "1. Keep the kettlebell close to your body.",
+      "2. Avoid rounding your back during the hinge.",
+      "3. Use a load that allows smooth, controlled repetitions."
+    ]
+  },
+
+  "kettlebell-goblet-lunge": {
+    startingPosition: [
+      "1. Stand upright with your feet hip-width apart.",
+      "2. Hold a kettlebell close to your chest with both hands.",
+      "3. Brace your core and keep your elbows pointed downward."
+    ],
+    execution: [
+      "1. Step one foot forward into a comfortable split stance.",
+      "2. Bend both knees and lower your hips toward the floor.",
+      "3. Keep your front heel grounded and your torso upright.",
+      "4. Push through your front foot to return to standing.",
+      "5. Alternate legs or complete the prescribed repetitions on one side."
+    ],
+    breathing: [
+      "1. Inhale as you lower into the lunge.",
+      "2. Exhale as you push back to standing."
+    ],
+    safetyTips: [
+      "1. Keep the kettlebell close to your chest.",
+      "2. Avoid allowing your front knee to collapse inward.",
+      "3. Use a shorter step if your balance or mobility is limited."
+    ]
+  },
+
+  "kettlebell-goblet-squat": {
+    startingPosition: [
+      "1. Stand with your feet slightly wider than hip-width apart.",
+      "2. Hold a kettlebell by its horns close to your chest.",
+      "3. Brace your core, lift your chest, and keep your elbows pointed down."
+    ],
+    execution: [
+      "1. Push your hips backward and begin bending your knees.",
+      "2. Lower your body between your thighs while keeping the kettlebell close.",
+      "3. Keep your heels grounded and knees tracking over your toes.",
+      "4. Pause briefly at a comfortable depth without rounding your back.",
+      "5. Push through your feet to return to standing."
+    ],
+    breathing: [
+      "1. Inhale as you lower into the squat.",
+      "2. Exhale as you rise to standing."
+    ],
+    safetyTips: [
+      "1. Keep your chest lifted and spine neutral.",
+      "2. Avoid allowing your knees to collapse inward.",
+      "3. Choose a kettlebell you can hold securely."
+    ]
+  },
+
+  "kettlebell-press": {
+    startingPosition: [
+      "1. Stand with your feet about hip-width apart.",
+      "2. Hold a kettlebell in one hand in the rack position against your shoulder.",
+      "3. Keep your wrist neutral, elbow close to your body, and core braced."
+    ],
+    execution: [
+      "1. Tighten your abdomen and glutes to stabilize your torso.",
+      "2. Press the kettlebell upward in a controlled path.",
+      "3. Keep your forearm aligned beneath the kettlebell as your arm extends.",
+      "4. Finish with the weight overhead without leaning excessively.",
+      "5. Lower the kettlebell slowly back into the rack position and switch sides."
+    ],
+    breathing: [
+      "1. Exhale as you press the kettlebell overhead.",
+      "2. Inhale as you lower it to the rack position."
+    ],
+    safetyTips: [
+      "1. Keep your wrist straight and stacked under the kettlebell.",
+      "2. Avoid arching your lower back to complete the press.",
+      "3. Use a lighter load if you cannot stabilize the weight overhead."
+    ]
+  },
+
+  "kettlebell-romanian-deadlift": {
+    startingPosition: [
+      "1. Stand with your feet hip-width apart and hold a kettlebell with both hands.",
+      "2. Let the kettlebell hang in front of your thighs.",
+      "3. Soften your knees, brace your core, and maintain a neutral spine."
+    ],
+    execution: [
+      "1. Push your hips backward while keeping the kettlebell close to your legs.",
+      "2. Lower the kettlebell along your thighs and shins.",
+      "3. Stop when you feel a strong hamstring stretch without rounding your back.",
+      "4. Drive your hips forward and squeeze your glutes to stand.",
+      "5. Finish upright without leaning backward."
+    ],
+    breathing: [
+      "1. Inhale as you hinge and lower the kettlebell.",
+      "2. Exhale as you extend your hips to stand."
+    ],
+    safetyTips: [
+      "1. Keep the kettlebell close to your body.",
+      "2. Maintain a slight knee bend rather than squatting deeply.",
+      "3. Stop the descent before your back begins to round."
+    ]
+  },
+
+  "kettlebell-row": {
+    startingPosition: [
+      "1. Stand with your feet hip-width apart while holding a kettlebell in one hand.",
+      "2. Hinge at your hips and place your free hand on a stable support if needed.",
+      "3. Keep your back neutral and let the kettlebell hang beneath your shoulder."
+    ],
+    execution: [
+      "1. Brace your core and keep your torso steady.",
+      "2. Pull your elbow backward toward your hip.",
+      "3. Draw the kettlebell toward your lower ribs without rotating your torso.",
+      "4. Squeeze your shoulder blade briefly at the top.",
+      "5. Lower the kettlebell slowly until your arm is extended and repeat on the other side."
+    ],
+    breathing: [
+      "1. Exhale as you row the kettlebell upward.",
+      "2. Inhale as you lower it."
+    ],
+    safetyTips: [
+      "1. Avoid twisting your torso to lift the weight.",
+      "2. Keep your back neutral throughout the hinge.",
+      "3. Use a stable support if balance is difficult."
+    ]
+  },
+
+  "kettlebell-snatch": {
+    startingPosition: [
+      "1. Place a kettlebell between your feet and stand with a hip-width stance.",
+      "2. Hinge at your hips and grip the handle with one hand.",
+      "3. Keep your back neutral, knees slightly bent, and free arm available for balance."
+    ],
+    execution: [
+      "1. Drive through your feet and extend your hips to swing the kettlebell upward.",
+      "2. Keep the kettlebell close as it rises past your torso.",
+      "3. Guide your hand through the handle as the kettlebell travels overhead.",
+      "4. Lock your arm in a stable overhead position with your wrist neutral.",
+      "5. Guide the kettlebell down smoothly into a backswing before repeating."
+    ],
+    breathing: [
+      "1. Exhale sharply as you drive the kettlebell upward.",
+      "2. Inhale as you guide it downward into the backswing."
+    ],
+    safetyTips: [
+      "1. Master the kettlebell swing and clean before attempting snatches.",
+      "2. Avoid letting the kettlebell crash onto the back of your wrist.",
+      "3. Use a clear overhead area and a manageable weight."
+    ]
+  },
+
+  "kettlebell-sumo-deadlift": {
+    startingPosition: [
+      "1. Stand with your feet wider than shoulder-width apart and toes turned slightly outward.",
+      "2. Place a kettlebell between your feet.",
+      "3. Bend your hips and knees, grip the handle with both hands, and keep your back neutral."
+    ],
+    execution: [
+      "1. Brace your core and keep your chest lifted.",
+      "2. Push through your feet and extend your knees and hips together.",
+      "3. Stand tall with the kettlebell hanging between your legs.",
+      "4. Push your hips backward and bend your knees to lower the weight.",
+      "5. Return the kettlebell to the floor with control."
+    ],
+    breathing: [
+      "1. Inhale and brace before lifting.",
+      "2. Exhale as you stand and inhale as you lower the kettlebell."
+    ],
+    safetyTips: [
+      "1. Keep your knees tracking in the direction of your toes.",
+      "2. Avoid rounding your lower back.",
+      "3. Keep the kettlebell centered between your feet."
+    ]
+  },
+
+  "kettlebell-swing": {
+    startingPosition: [
+      "1. Stand with your feet slightly wider than hip-width apart.",
+      "2. Place a kettlebell on the floor slightly in front of your feet.",
+      "3. Hinge at your hips, grip the handle with both hands, and keep your back neutral."
+    ],
+    execution: [
+      "1. Hike the kettlebell backward between your thighs to begin the swing.",
+      "2. Drive your hips forward powerfully to propel the kettlebell upward.",
+      "3. Allow the kettlebell to float to about chest height while keeping your arms relaxed.",
+      "4. Hinge at your hips as the kettlebell returns between your legs.",
+      "5. Continue the rhythm by driving your hips forward rather than lifting with your arms."
+    ],
+    breathing: [
+      "1. Exhale sharply as you drive your hips forward.",
+      "2. Inhale as the kettlebell swings back between your legs."
+    ],
+    safetyTips: [
+      "1. Use a hip hinge rather than a deep squat.",
+      "2. Keep your back neutral and kettlebell close during the backswing.",
+      "3. Learn the movement with a light kettlebell before increasing weight."
+    ]
+  },
+
+  "kettlebell-windmill": {
+    startingPosition: [
+      "1. Stand with your feet slightly wider than shoulder-width apart.",
+      "2. Press a light kettlebell overhead in one hand and keep your arm stable.",
+      "3. Turn your feet slightly away from the raised arm and look toward the kettlebell if comfortable."
+    ],
+    execution: [
+      "1. Shift your hips toward the side of the raised arm.",
+      "2. Hinge at your hips and lower your free hand along your leg.",
+      "3. Rotate your torso gently while keeping the kettlebell stacked above your shoulder.",
+      "4. Lower only as far as you can maintain balance and a stable overhead arm.",
+      "5. Drive your hips back toward center and return to standing."
+    ],
+    breathing: [
+      "1. Inhale as you hinge and lower your torso.",
+      "2. Exhale as you return to standing."
+    ],
+    safetyTips: [
+      "1. Begin with no weight until you have comfortable mobility and control.",
+      "2. Keep your overhead shoulder stable throughout.",
+      "3. Avoid forcing your torso into a deep rotation or side bend."
+    ]
+  },
+
+  "knee-plank": {
+    startingPosition: [
+      "1. Begin on your hands and knees on a comfortable exercise mat.",
+      "2. Position your hands beneath your shoulders.",
+      "3. Extend your upper body forward and align your shoulders, hips, and knees."
+    ],
+    execution: [
+      "1. Lower your forearms or remain on your hands, depending on the variation.",
+      "2. Tighten your abdominal muscles and glutes.",
+      "3. Keep your body in a straight line from your head to your knees.",
+      "4. Hold the position while maintaining steady tension.",
+      "5. Relax carefully by lowering your hips and returning to your hands and knees."
+    ],
+    breathing: [
+      "1. Breathe steadily throughout the hold.",
+      "2. Avoid holding your breath while bracing your abdomen."
+    ],
+    safetyTips: [
+      "1. Keep your hips from sagging or rising too high.",
+      "2. Maintain a neutral neck and look toward the floor.",
+      "3. Stop if you experience wrist, shoulder, or lower-back pain."
+    ]
+  },
+
+  "knee-push-up": {
+    startingPosition: [
+      "1. Begin on your hands and knees on an exercise mat.",
+      "2. Place your hands slightly wider than shoulder-width apart.",
+      "3. Move your knees backward until your body forms a straight line from head to knees."
+    ],
+    execution: [
+      "1. Brace your core and keep your hips aligned with your shoulders.",
+      "2. Bend your elbows to lower your chest toward the floor.",
+      "3. Keep your elbows at a comfortable angle to your torso.",
+      "4. Lower until your chest approaches the floor without resting on it.",
+      "5. Press through your palms to return to the starting position."
+    ],
+    breathing: [
+      "1. Inhale as you lower your chest.",
+      "2. Exhale as you push back up."
+    ],
+    safetyTips: [
+      "1. Avoid allowing your hips to sag toward the floor.",
+      "2. Keep your wrists aligned beneath your shoulders.",
+      "3. Use a comfortable range that does not cause shoulder pain."
+    ]
+  },
+
+  "knee-side-plank": {
+    startingPosition: [
+      "1. Lie on your side with your knees bent and stacked.",
+      "2. Place your elbow directly beneath your shoulder.",
+      "3. Keep your hips aligned with your shoulders and knees."
+    ],
+    execution: [
+      "1. Brace your abdomen and press your forearm into the floor.",
+      "2. Lift your hips until your torso forms a straight line from shoulders to knees.",
+      "3. Keep your knees stacked and avoid rotating your upper body.",
+      "4. Hold the position while maintaining steady abdominal tension.",
+      "5. Lower your hips slowly and repeat on the opposite side."
+    ],
+    breathing: [
+      "1. Breathe steadily while holding the position.",
+      "2. Exhale gently as you lower your hips."
+    ],
+    safetyTips: [
+      "1. Keep your supporting elbow directly beneath your shoulder.",
+      "2. Avoid allowing your hips to rotate forward or backward.",
+      "3. Stop if you experience shoulder or lower-back discomfort."
+    ]
+  },
+
+  "kneeling-hip-flexor-stretch": {
+    startingPosition: [
+      "1. Kneel on an exercise mat with one knee on the floor.",
+      "2. Place the opposite foot flat in front of you with the knee bent.",
+      "3. Keep your torso upright and brace your abdomen gently."
+    ],
+    execution: [
+      "1. Squeeze the glute of the kneeling leg.",
+      "2. Shift your hips forward slightly while keeping your torso upright.",
+      "3. Maintain a neutral lower back rather than arching backward.",
+      "4. Hold the stretch when you feel tension in the front of the kneeling hip.",
+      "5. Return to the starting position slowly and switch sides."
+    ],
+    breathing: [
+      "1. Inhale gently as you establish your position.",
+      "2. Exhale slowly while maintaining the stretch."
+    ],
+    safetyTips: [
+      "1. Place padding beneath your kneeling knee.",
+      "2. Avoid forcing your hips too far forward.",
+      "3. Stop if you feel sharp pain or pinching in the hip."
+    ]
+  },
+
+  "knees-to-chest": {
+    startingPosition: [
+      "1. Lie on your back on a comfortable exercise mat.",
+      "2. Extend your legs and relax your shoulders.",
+      "3. Keep your head resting on the mat and your spine neutral."
+    ],
+    execution: [
+      "1. Bend both knees and bring them gently toward your chest.",
+      "2. Hold the backs of your thighs or your shins with both hands.",
+      "3. Draw your knees closer only until you feel a comfortable lower-back stretch.",
+      "4. Hold the position while relaxing your shoulders and breathing normally.",
+      "5. Release your legs slowly and return your feet to the floor."
+    ],
+    breathing: [
+      "1. Inhale gently as you bring your knees toward your chest.",
+      "2. Exhale slowly while holding the stretch."
+    ],
+    safetyTips: [
+      "1. Avoid pulling your knees forcefully toward your chest.",
+      "2. Keep your neck and shoulders relaxed.",
+      "3. Stop if the position increases back or hip pain."
+    ]
+  },
+
+  "l-sit": {
+    startingPosition: [
+      "1. Sit between two stable parallel bars or on sturdy parallettes.",
+      "2. Grip the supports firmly and position your shoulders over your hands.",
+      "3. Press down through your hands and lift your body slightly from the floor."
+    ],
+    execution: [
+      "1. Depress your shoulders and brace your abdominal muscles.",
+      "2. Extend both legs forward while keeping your knees straight.",
+      "3. Raise your legs until they are approximately parallel to the floor.",
+      "4. Hold the L-shaped position while keeping your torso upright.",
+      "5. Bend your knees if needed and lower your body with control."
+    ],
+    breathing: [
+      "1. Breathe steadily during the hold.",
+      "2. Exhale gently as you lower your body."
+    ],
+    safetyTips: [
+      "1. Use secure supports that cannot slide or tip.",
+      "2. Start with bent-knee holds if straight legs are too difficult.",
+      "3. Avoid forcing your wrists or shoulders into painful positions."
+    ]
+  },
+
+  "landmine-press": {
+    startingPosition: [
+      "1. Secure one end of a barbell in a landmine attachment.",
+      "2. Stand facing the free end and hold it at shoulder height with both hands or one hand.",
+      "3. Set your feet comfortably, brace your core, and keep your torso upright."
+    ],
+    execution: [
+      "1. Position the bar near your shoulder with your elbow bent.",
+      "2. Press the bar forward and upward along its natural arc.",
+      "3. Keep your ribs down and avoid leaning backward.",
+      "4. Extend your arm without shrugging excessively.",
+      "5. Lower the bar slowly back toward your shoulder."
+    ],
+    breathing: [
+      "1. Exhale as you press the bar upward.",
+      "2. Inhale as you lower it."
+    ],
+    safetyTips: [
+      "1. Ensure the bar is securely fixed in the landmine attachment.",
+      "2. Keep your torso stable rather than leaning back.",
+      "3. Use a load that allows smooth shoulder movement."
+    ]
+  },
+
+  "landmine-romanian-deadlift": {
+    startingPosition: [
+      "1. Secure one end of a barbell in a landmine attachment.",
+      "2. Stand facing the free end and hold the bar with both hands in front of your thighs.",
+      "3. Set your feet hip-width apart, soften your knees, and brace your core."
+    ],
+    execution: [
+      "1. Push your hips backward while keeping the bar close to your body.",
+      "2. Lower your torso by hinging at the hips.",
+      "3. Maintain a neutral spine and slight knee bend throughout.",
+      "4. Stop when you feel a comfortable hamstring stretch.",
+      "5. Drive your hips forward to return to standing."
+    ],
+    breathing: [
+      "1. Inhale as you hinge forward.",
+      "2. Exhale as you extend your hips and stand."
+    ],
+    safetyTips: [
+      "1. Keep your back neutral throughout the movement.",
+      "2. Avoid turning the exercise into a deep squat.",
+      "3. Do not force the bar beyond your comfortable range."
+    ]
+  },
+
+  "landmine-rotation": {
+    startingPosition: [
+      "1. Secure one end of a barbell in a landmine attachment.",
+      "2. Stand facing the free end and hold it with both hands in front of your torso.",
+      "3. Set your feet slightly wider than shoulder-width apart and brace your core."
+    ],
+    execution: [
+      "1. Begin with the bar held in front of your hips.",
+      "2. Rotate your torso and guide the bar toward one side.",
+      "3. Pivot your feet as needed so your hips and torso rotate together.",
+      "4. Sweep the bar in a controlled arc toward the opposite side.",
+      "5. Return through the center and repeat without using momentum."
+    ],
+    breathing: [
+      "1. Exhale as you rotate the bar toward each side.",
+      "2. Inhale as you guide it back through the center."
+    ],
+    safetyTips: [
+      "1. Keep your core engaged throughout the rotation.",
+      "2. Avoid twisting sharply through your lower back.",
+      "3. Start with a light load and controlled range."
+    ]
+  },
+
+  "landmine-squat": {
+    startingPosition: [
+      "1. Secure one end of a barbell in a landmine attachment.",
+      "2. Hold the free end of the bar close to your chest with both hands.",
+      "3. Stand with your feet about shoulder-width apart and brace your core."
+    ],
+    execution: [
+      "1. Keep the bar close to your chest and lift your elbows comfortably.",
+      "2. Push your hips backward and bend your knees to lower into a squat.",
+      "3. Keep your chest lifted and knees tracking over your toes.",
+      "4. Descend to a comfortable depth while maintaining a neutral spine.",
+      "5. Push through your feet to return to standing."
+    ],
+    breathing: [
+      "1. Inhale as you lower into the squat.",
+      "2. Exhale as you stand back up."
+    ],
+    safetyTips: [
+      "1. Confirm that the landmine attachment is secure.",
+      "2. Avoid rounding your back at the bottom.",
+      "3. Keep the bar stable and close to your chest."
+    ]
+  },
+
+  "lat-pulldown": {
+    startingPosition: [
+      "1. Sit at the lat pulldown machine and adjust the thigh pad securely.",
+      "2. Grip the bar wider than shoulder-width apart with your palms facing forward.",
+      "3. Sit tall, brace your core, and allow your arms to extend overhead."
+    ],
+    execution: [
+      "1. Pull your shoulder blades down and back to initiate the movement.",
+      "2. Bend your elbows and draw the bar toward your upper chest.",
+      "3. Keep your torso slightly leaned back without swinging.",
+      "4. Pause briefly while squeezing your back muscles.",
+      "5. Extend your arms slowly and return the bar overhead under control."
+    ],
+    breathing: [
+      "1. Exhale as you pull the bar downward.",
+      "2. Inhale as you return the bar upward."
+    ],
+    safetyTips: [
+      "1. Pull the bar toward your upper chest, not behind your neck.",
+      "2. Avoid using momentum or excessive backward leaning.",
+      "3. Keep your grip secure and wrists neutral."
+    ]
+  },
+
+  "lateral-lunge": {
+    startingPosition: [
+      "1. Stand upright with your feet wider than hip-width apart.",
+      "2. Keep your toes pointing mostly forward and arms in front for balance.",
+      "3. Brace your core and maintain an upright torso."
+    ],
+    execution: [
+      "1. Shift your weight toward one side and bend that knee.",
+      "2. Push your hips backward while keeping the opposite leg extended.",
+      "3. Keep the bent knee tracking in line with your toes.",
+      "4. Push through the bent leg to return to the center.",
+      "5. Repeat on the opposite side with controlled movement."
+    ],
+    breathing: [
+      "1. Inhale as you shift into the lateral lunge.",
+      "2. Exhale as you push back to the center."
+    ],
+    safetyTips: [
+      "1. Keep your working heel grounded.",
+      "2. Avoid allowing your knee to collapse inward.",
+      "3. Use a shorter range if your hips or ankles feel restricted."
+    ]
+  },
+
+  "lateral-neck-raise": {
+    startingPosition: [
+      "1. Sit or stand upright with your shoulders relaxed.",
+      "2. Keep your head centered and eyes facing forward.",
+      "3. Position your hands lightly against the side of your head only if using gentle manual resistance."
+    ],
+    execution: [
+      "1. Slowly tilt your head toward one shoulder.",
+      "2. Keep your shoulders down and avoid raising them toward your ear.",
+      "3. If using your hand, apply only light resistance while maintaining controlled movement.",
+      "4. Return your head to the center without jerking.",
+      "5. Repeat on the opposite side."
+    ],
+    breathing: [
+      "1. Exhale gently as you tilt your head.",
+      "2. Inhale as you return to the center."
+    ],
+    safetyTips: [
+      "1. Use very light resistance and a small range of motion.",
+      "2. Avoid neck bridges or forceful pressure on the head.",
+      "3. Stop immediately if you feel dizziness, tingling, or neck pain."
+    ]
+  },
+
+  "lateral-raises": {
+    startingPosition: [
+      "1. Stand upright with a dumbbell in each hand.",
+      "2. Let your arms hang beside your body with palms facing inward.",
+      "3. Keep your elbows slightly bent and brace your core."
+    ],
+    execution: [
+      "1. Raise both arms outward to your sides.",
+      "2. Lead with your elbows while keeping your wrists neutral.",
+      "3. Lift until your arms approach shoulder height without shrugging.",
+      "4. Pause briefly while maintaining control.",
+      "5. Lower the dumbbells slowly to your sides."
+    ],
+    breathing: [
+      "1. Exhale as you raise the dumbbells.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Use light weights that allow controlled movement.",
+      "2. Avoid swinging your torso or shrugging your shoulders.",
+      "3. Stop at a comfortable height if your shoulders feel pinched."
+    ]
+  },
+
+  "lateral-step-up": {
+    startingPosition: [
+      "1. Stand beside a stable step or platform.",
+      "2. Place the foot closest to the platform firmly on top.",
+      "3. Keep your torso upright, core braced, and arms ready for balance."
+    ],
+    execution: [
+      "1. Press through the foot on the platform to lift your body.",
+      "2. Bring your opposite foot up onto the platform.",
+      "3. Stand tall without pushing excessively from the trailing leg.",
+      "4. Step down slowly to the starting position.",
+      "5. Complete the repetitions on one side before switching."
+    ],
+    breathing: [
+      "1. Exhale as you step up.",
+      "2. Inhale as you step down."
+    ],
+    safetyTips: [
+      "1. Use a stable platform of manageable height.",
+      "2. Keep your working knee aligned with your toes.",
+      "3. Avoid dropping quickly off the platform."
+    ]
+  },
+
+  "leg-curl": {
+    startingPosition: [
+      "1. Adjust the leg curl machine so the knee joint aligns with its pivot.",
+      "2. Position the resistance pad just above your heels or lower calves.",
+      "3. Lie or sit securely against the machine support, depending on the machine type."
+    ],
+    execution: [
+      "1. Brace your core and grip the handles.",
+      "2. Bend your knees to draw the resistance pad toward your body.",
+      "3. Curl until you feel a strong hamstring contraction without lifting your hips.",
+      "4. Pause briefly at the contracted position.",
+      "5. Extend your legs slowly back to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you curl the pad toward your body.",
+      "2. Inhale as you extend your legs."
+    ],
+    safetyTips: [
+      "1. Align your knees with the machine's pivot point.",
+      "2. Avoid using momentum or lifting your hips.",
+      "3. Do not force your knees into a painful range."
+    ]
+  },
+
+  "leg-extension": {
+    startingPosition: [
+      "1. Adjust the seat so your knees align with the machine's pivot point.",
+      "2. Position the resistance pad against the front of your lower legs above your ankles.",
+      "3. Sit with your back supported and grip the handles."
+    ],
+    execution: [
+      "1. Brace your core and keep your thighs against the seat.",
+      "2. Extend your knees to raise the resistance pad.",
+      "3. Continue until your legs are nearly straight without forcefully locking your knees.",
+      "4. Pause briefly while contracting your quadriceps.",
+      "5. Lower the pad slowly back to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you extend your legs.",
+      "2. Inhale as you lower the resistance pad."
+    ],
+    safetyTips: [
+      "1. Adjust the machine to align with your knee joints.",
+      "2. Avoid swinging or kicking the weight upward.",
+      "3. Use a comfortable range if your knees are sensitive."
+    ]
+  },
+
+  "leg-press": {
+    startingPosition: [
+      "1. Sit on the leg press machine with your back and hips supported.",
+      "2. Place your feet shoulder-width apart on the platform.",
+      "3. Release the safety handles while keeping your knees slightly bent."
+    ],
+    execution: [
+      "1. Brace your core and lower the platform by bending your knees.",
+      "2. Keep your heels grounded and knees tracking over your toes.",
+      "3. Lower until your thighs approach your torso without your hips lifting from the seat.",
+      "4. Push through your feet to extend your legs.",
+      "5. Stop just before locking your knees and repeat."
+    ],
+    breathing: [
+      "1. Inhale as you lower the platform.",
+      "2. Exhale as you press the platform away."
+    ],
+    safetyTips: [
+      "1. Keep your hips and lower back supported against the seat.",
+      "2. Never allow your knees to collapse inward.",
+      "3. Avoid locking your knees at the top."
+    ]
+  },
+
+  "leg-press-calf-raise": {
+    startingPosition: [
+      "1. Sit securely in the leg press machine with your back supported.",
+      "2. Position the balls of your feet near the lower edge of the platform.",
+      "3. Keep your legs nearly straight with a slight bend in your knees."
+    ],
+    execution: [
+      "1. Press the platform away until your legs are stable and the safety locks are released.",
+      "2. Keep your knees steady and lower your heels to stretch your calves.",
+      "3. Push through the balls of your feet to raise your heels.",
+      "4. Squeeze your calf muscles briefly at the top.",
+      "5. Lower your heels slowly and repeat."
+    ],
+    breathing: [
+      "1. Exhale as you raise your heels.",
+      "2. Inhale as you lower your heels."
+    ],
+    safetyTips: [
+      "1. Keep the balls of your feet securely supported on the platform.",
+      "2. Avoid bouncing at the bottom of the stretch.",
+      "3. Keep your knees stable and do not lock them forcefully."
+    ]
+  },
+
+  "leg-press-moving-plate": {
+    startingPosition: [
+      "1. Sit securely in the leg press machine and support your back against the pad.",
+      "2. Place your feet shoulder-width apart on the moving platform.",
+      "3. Release the safety mechanism and keep your knees slightly bent."
+    ],
+    execution: [
+      "1. Brace your core and slowly bend your knees to bring the platform toward you.",
+      "2. Keep your feet flat and knees tracking in line with your toes.",
+      "3. Lower only as far as your hips and lower back remain supported.",
+      "4. Push through your feet to move the platform away.",
+      "5. Stop before forcefully locking your knees and repeat with control."
+    ],
+    breathing: [
+      "1. Inhale as the platform moves toward you.",
+      "2. Exhale as you press the platform away."
+    ],
+    safetyTips: [
+      "1. Check the machine's safety mechanism before starting.",
+      "2. Do not allow your lower back to round away from the pad.",
+      "3. Use a manageable range and avoid locking your knees."
+    ]
+  },
+
+  "leg-raises": {
+    startingPosition: [
+      "1. Lie flat on your back with your legs extended.",
+      "2. Place your hands beside your hips or beneath your pelvis for support.",
+      "3. Brace your abdomen and gently press your lower back toward the floor."
+    ],
+    execution: [
+      "1. Keep your legs together and knees straight or slightly bent.",
+      "2. Raise both legs upward by flexing at the hips.",
+      "3. Lift until your legs approach a vertical position without lifting your lower back excessively.",
+      "4. Lower your legs slowly while maintaining abdominal tension.",
+      "5. Stop before your lower back arches away from the floor."
+    ],
+    breathing: [
+      "1. Exhale as you raise your legs.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Keep your lower back supported against the floor.",
+      "2. Bend your knees if straight-leg raises are too difficult.",
+      "3. Avoid lowering your legs farther than you can control."
+    ]
+  },
+
+  "leg-swings": {
+    startingPosition: [
+      "1. Stand beside a stable support such as a wall or rail.",
+      "2. Place one hand on the support and stand tall.",
+      "3. Shift your weight onto one leg while keeping your core engaged."
+    ],
+    execution: [
+      "1. Swing the free leg forward in a controlled motion.",
+      "2. Allow the leg to travel backward without arching your lower back.",
+      "3. Keep your torso upright and avoid rotating your hips excessively.",
+      "4. Continue swinging smoothly through a comfortable range.",
+      "5. Complete the repetitions and switch legs."
+    ],
+    breathing: [
+      "1. Breathe naturally throughout the swings.",
+      "2. Avoid holding your breath as the range increases."
+    ],
+    safetyTips: [
+      "1. Hold a stable support to maintain balance.",
+      "2. Begin with small swings and gradually increase the range.",
+      "3. Avoid forcing the leg into painful positions."
+    ]
+  },
+
+  "lying-spinal-twist": {
+    startingPosition: [
+      "1. Lie on your back with your arms extended out to the sides.",
+      "2. Bend both knees and place your feet flat on the floor.",
+      "3. Keep your shoulders relaxed and gently brace your abdomen."
+    ],
+    execution: [
+      "1. Lift your feet slightly and bring your knees together.",
+      "2. Slowly lower both knees toward one side.",
+      "3. Keep your shoulders in contact with the floor as much as comfortable.",
+      "4. Pause when you feel a gentle stretch through your lower back or hips.",
+      "5. Return your knees to the center and repeat on the opposite side."
+    ],
+    breathing: [
+      "1. Inhale as you bring your knees toward the center.",
+      "2. Exhale slowly as you lower them to each side."
+    ],
+    safetyTips: [
+      "1. Keep the movement gentle and controlled.",
+      "2. Do not force your knees to touch the floor.",
+      "3. Stop if the twist causes sharp or radiating pain."
+    ]
+  },
+
+  "machine-abdominal-crunch": {
+    startingPosition: [
+      "1. Sit on the abdominal crunch machine and adjust the seat and pads.",
+      "2. Position your chest or shoulders securely against the machine's resistance pads.",
+      "3. Grip the handles and brace your abdominal muscles."
+    ],
+    execution: [
+      "1. Curl your upper torso forward by contracting your abdominal muscles.",
+      "2. Keep your hips stable and avoid pulling excessively with your arms.",
+      "3. Continue until you feel a strong abdominal contraction.",
+      "4. Pause briefly at the bottom of the crunch.",
+      "5. Return slowly to the starting position without letting the weight stack slam."
+    ],
+    breathing: [
+      "1. Exhale as you crunch forward.",
+      "2. Inhale as you return to the starting position."
+    ],
+    safetyTips: [
+      "1. Adjust the machine to fit your body comfortably.",
+      "2. Avoid pulling your neck or forcing your head forward.",
+      "3. Use controlled resistance instead of jerking the machine."
+    ]
+  },
+
+  "machine-glute-kickback": {
+    startingPosition: [
+      "1. Adjust the machine so the working leg can move comfortably.",
+      "2. Position your torso against the support and grip the handles.",
+      "3. Place one foot against the designated footplate and brace your core."
+    ],
+    execution: [
+      "1. Keep your pelvis stable and your torso supported.",
+      "2. Push the working leg backward by extending your hip.",
+      "3. Squeeze your glute at the end of the movement without arching your back.",
+      "4. Pause briefly while keeping the knee and foot aligned.",
+      "5. Return the leg slowly to the starting position and switch sides."
+    ],
+    breathing: [
+      "1. Exhale as you push your leg backward.",
+      "2. Inhale as you return the leg forward."
+    ],
+    safetyTips: [
+      "1. Keep your hips square and avoid rotating your pelvis.",
+      "2. Do not use momentum or excessive lower-back extension.",
+      "3. Adjust the machine to prevent uncomfortable joint positioning."
+    ]
+  },
+
+  "machine-high-row": {
+    startingPosition: [
+      "1. Adjust the seat and chest support so the handles are within comfortable reach.",
+      "2. Sit with your chest supported and feet firmly planted.",
+      "3. Grip the handles with your arms extended and shoulders relaxed."
+    ],
+    execution: [
+      "1. Brace your core and draw your shoulder blades down and back.",
+      "2. Pull the handles toward your upper torso by bending your elbows.",
+      "3. Keep your chest against the support and avoid shrugging.",
+      "4. Squeeze your upper-back muscles briefly at the end of the pull.",
+      "5. Extend your arms slowly to return to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you pull the handles toward your body.",
+      "2. Inhale as you extend your arms."
+    ],
+    safetyTips: [
+      "1. Keep your chest supported throughout the exercise.",
+      "2. Avoid jerking the handles or using your lower back.",
+      "3. Use a grip and range that feel comfortable for your shoulders."
+    ]
+  },
+
+  "machine-lateral-raise": {
+    startingPosition: [
+      "1. Adjust the seat so the machine's pivot aligns with your shoulders.",
+      "2. Position your arms against the resistance pads.",
+      "3. Sit upright with your back supported and core braced."
+    ],
+    execution: [
+      "1. Keep your shoulders relaxed and elbows slightly bent.",
+      "2. Raise your arms outward against the machine's resistance.",
+      "3. Lift until your upper arms approach shoulder height.",
+      "4. Pause briefly while keeping your torso still.",
+      "5. Lower the pads slowly to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you raise your arms.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Adjust the machine to fit your shoulder position.",
+      "2. Avoid shrugging or leaning to move the resistance.",
+      "3. Use a comfortable range if your shoulders feel pinched."
+    ]
+  },
+
+  "machine-preacher-curl": {
+    startingPosition: [
+      "1. Adjust the seat so your upper arms rest comfortably on the preacher pad.",
+      "2. Grip the machine handles with your elbows aligned to the pad.",
+      "3. Keep your chest supported and shoulders relaxed."
+    ],
+    execution: [
+      "1. Begin with your arms extended without forcefully locking your elbows.",
+      "2. Curl the handles upward by bending your elbows.",
+      "3. Keep your upper arms pressed against the pad throughout the movement.",
+      "4. Squeeze your biceps briefly near the top.",
+      "5. Lower the handles slowly to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you curl the handles upward.",
+      "2. Inhale as you lower them."
+    ],
+    safetyTips: [
+      "1. Avoid hyperextending your elbows at the bottom.",
+      "2. Keep your upper arms supported on the pad.",
+      "3. Use a load that allows a slow, controlled lowering phase."
+    ]
+  },
+
+  "machine-pullover": {
+    startingPosition: [
+      "1. Adjust the seat and machine pads so your shoulders align with the pivot.",
+      "2. Sit with your back supported and grip the handles.",
+      "3. Position your arms overhead or in the machine's designated starting position."
+    ],
+    execution: [
+      "1. Brace your core and keep your torso stable.",
+      "2. Pull the handles downward in an arc toward your thighs.",
+      "3. Keep a slight bend in your elbows and focus on moving through your shoulders.",
+      "4. Pause briefly when your arms reach a comfortable position near your torso.",
+      "5. Return the handles overhead slowly without allowing the weight stack to slam."
+    ],
+    breathing: [
+      "1. Exhale as you pull the handles downward.",
+      "2. Inhale as you return to the starting position."
+    ],
+    safetyTips: [
+      "1. Adjust the machine to match your shoulder range of motion.",
+      "2. Avoid arching your lower back to complete the movement.",
+      "3. Use a manageable load and maintain a controlled tempo."
+    ]
+  },
+
+  "machine-row": {
+    startingPosition: [
+      "1. Adjust the seat and chest support so the handles are within reach.",
+      "2. Sit with your feet firmly planted and chest supported if the machine has a pad.",
+      "3. Grip the handles with your arms extended and shoulders relaxed."
+    ],
+    execution: [
+      "1. Brace your core and draw your shoulder blades backward.",
+      "2. Pull the handles toward your torso by bending your elbows.",
+      "3. Keep your elbows close to your body or follow the machine's intended path.",
+      "4. Pause briefly while squeezing your back muscles.",
+      "5. Extend your arms slowly and return to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you pull the handles toward your torso.",
+      "2. Inhale as you extend your arms."
+    ],
+    safetyTips: [
+      "1. Keep your torso stable and avoid rocking backward.",
+      "2. Do not shrug your shoulders toward your ears.",
+      "3. Choose a resistance that allows a full, controlled range."
+    ]
+  },
+
+  "machine-triceps-extension": {
+    startingPosition: [
+      "1. Adjust the seat and arm pads so your elbows align with the machine's pivot.",
+      "2. Sit upright with your back supported and grip the handles.",
+      "3. Position your elbows comfortably and brace your core."
+    ],
+    execution: [
+      "1. Begin with your elbows bent at the machine's starting position.",
+      "2. Extend your elbows to press the handles through the machine's range.",
+      "3. Keep your upper arms stable and avoid moving your shoulders.",
+      "4. Pause briefly near full extension without locking your elbows aggressively.",
+      "5. Bend your elbows slowly to return to the starting position."
+    ],
+    breathing: [
+      "1. Exhale as you extend your elbows.",
+      "2. Inhale as you return to the starting position."
+    ],
+    safetyTips: [
+      "1. Adjust the machine so your elbows are properly aligned.",
+      "2. Avoid using momentum or moving your upper arms excessively.",
+      "3. Stop if you feel sharp elbow or shoulder discomfort."
+    ]
+  },
+
+  "marching-in-place": {
+    startingPosition: [
+      "1. Stand upright with your feet about hip-width apart.",
+      "2. Keep your arms relaxed at your sides and shoulders down.",
+      "3. Brace your core gently and look straight ahead."
+    ],
+    execution: [
+      "1. Lift your right knee toward a comfortable height.",
+      "2. Lower your right foot gently and lift your left knee.",
+      "3. Swing the opposite arm naturally with each leg lift.",
+      "4. Keep your torso upright and maintain steady balance.",
+      "5. Continue alternating legs at a comfortable, consistent pace."
+    ],
+    breathing: [
+      "1. Breathe naturally as you alternate your steps.",
+      "2. Maintain a steady breathing rhythm throughout."
+    ],
+    safetyTips: [
+      "1. Keep your steps controlled and avoid leaning backward.",
+      "2. Hold a stable support if your balance is limited.",
+      "3. Wear comfortable footwear and use a clear surface."
+    ]
+  },
+
+  "meadows-row": {
+    startingPosition: [
+      "1. Secure one end of a barbell in a landmine attachment.",
+      "2. Stand beside the free end with a staggered stance and hinge forward.",
+      "3. Grip the bar with the hand closest to it and support your free hand on your thigh."
+    ],
+    execution: [
+      "1. Brace your core and keep your back neutral.",
+      "2. Pull the bar upward by driving your elbow toward your hip.",
+      "3. Keep your torso stable and avoid rotating to lift the weight.",
+      "4. Squeeze your back muscles briefly at the top.",
+      "5. Lower the bar slowly until your arm is extended and repeat on the other side."
+    ],
+    breathing: [
+      "1. Exhale as you row the bar upward.",
+      "2. Inhale as you lower it."
+    ],
+    safetyTips: [
+      "1. Ensure the bar is securely positioned in the landmine attachment.",
+      "2. Avoid twisting your torso or rounding your back.",
+      "3. Use a manageable load that allows controlled repetitions."
+    ]
+  },
+
+  "medicine-ball-chest-pass": {
+    startingPosition: [
+      "1. Stand facing a sturdy wall or a training partner at a safe distance.",
+      "2. Hold a medicine ball with both hands at chest height.",
+      "3. Set your feet shoulder-width apart and brace your core."
+    ],
+    execution: [
+      "1. Bend your elbows and bring the ball close to your chest.",
+      "2. Slightly bend your knees and prepare to drive forward.",
+      "3. Extend your arms powerfully to throw the ball straight ahead.",
+      "4. Follow through with your hands while maintaining a stable stance.",
+      "5. Catch the returning ball softly or retrieve it before repeating."
+    ],
+    breathing: [
+      "1. Inhale as you prepare with the ball at your chest.",
+      "2. Exhale as you throw the ball forward."
+    ],
+    safetyTips: [
+      "1. Use a wall or partner that can safely receive the ball.",
+      "2. Keep the throwing area clear of other people.",
+      "3. Start with a lightweight medicine ball and controlled power."
+    ]
+  },
+
+  "medicine-ball-slam": {
+    startingPosition: [
+      "1. Stand with your feet about shoulder-width apart.",
+      "2. Hold a medicine ball securely with both hands in front of your body.",
+      "3. Brace your core and keep your knees slightly bent."
+    ],
+    execution: [
+      "1. Raise the medicine ball overhead while extending your body comfortably.",
+      "2. Brace your abdomen and drive your hips backward slightly.",
+      "3. Slam the ball forcefully toward the floor in front of your feet.",
+      "4. Bend your knees and hips to absorb the movement as the ball rebounds or stops.",
+      "5. Retrieve the ball safely and return to the starting position."
+    ],
+    breathing: [
+      "1. Inhale as you raise the ball overhead.",
+      "2. Exhale forcefully as you slam the ball downward."
+    ],
+    safetyTips: [
+      "1. Use a medicine ball designed for slamming.",
+      "2. Keep your back neutral and avoid bending only through your waist.",
+      "3. Ensure the floor and surrounding area are suitable and clear."
+    ]
+  },
+
+  "mountain-climbers": {
+    startingPosition: [
+      "1. Begin in a high-plank position with your hands beneath your shoulders.",
+      "2. Extend your legs behind you and align your body from head to heels.",
+      "3. Brace your core and keep your hips level."
+    ],
+    execution: [
+      "1. Drive your right knee toward your chest while keeping your upper body stable.",
+      "2. Extend your right leg back to the plank position.",
+      "3. Immediately drive your left knee toward your chest.",
+      "4. Alternate legs in a smooth running motion while maintaining a stable torso.",
+      "5. Continue at a controlled pace without allowing your hips to bounce excessively."
+    ],
+    breathing: [
+      "1. Breathe rhythmically as you alternate your knees.",
+      "2. Avoid holding your breath as the pace increases."
+    ],
+    safetyTips: [
+      "1. Keep your hands directly beneath your shoulders.",
+      "2. Avoid letting your hips sag or rise excessively.",
+      "3. Slow down or elevate your hands if you cannot maintain proper form."
+    ]
   }
 };
