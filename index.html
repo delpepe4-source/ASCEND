@@ -1,1 +1,291 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ===== APP CONFIGURATION ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101211">
+    <meta name="description" content="ASCEND — Organize your life. Improve yourself. Keep moving forward.">
+
+    <title>ASCEND — Personal Growth System</title>
+
+    <!-- ===== FONTS ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ===== GLOBAL STYLES ===== -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <!-- =====================================
+             HOME SCREEN
+        ====================================== -->
+        <section id="homeScreen" class="screen screen--active" data-screen="home">
+
+            <div class="page">
+
+                <!-- ===== HOME HEADER ===== -->
+                <header class="home-header">
+                    <div class="brand">
+                        <div class="wordmark">ASC<span>Ξ</span>ND</div>
+                        <div class="descriptor">PERSONAL GROWTH SYSTEM</div>
+                    </div>
+
+                    <button
+                        class="profile-button"
+                        type="button"
+                        data-navigate="profile"
+                        aria-label="Open profile"
+                    >
+                        <svg width="19" height="19" viewBox="0 0 24 24"
+                             fill="none" stroke="currentColor" stroke-width="1.4">
+                            <circle cx="12" cy="8" r="3.5"/>
+                            <path d="M5 21c0-4 2.8-6.5 7-6.5s7 2.5 7 6.5"/>
+                        </svg>
+                    </button>
+                </header>
+
+                <main>
+
+                    <!-- ===== HOME: FEATURE PANEL ===== -->
+                    <section class="music-panel" aria-label="Daily reflection">
+                        <img
+                            class="music-image"
+                            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85"
+                            alt="Atmospheric landscape at sunrise"
+                        >
+
+                        <div class="music-content">
+                            <div class="music-track">The Quiet Within</div>
+                            <div class="music-artist">A moment to slow down</div>
+
+                            <div class="music-controls" aria-hidden="true">
+                                <span>‹</span>
+                                <span class="music-play">▶</span>
+                                <span>›</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ===== HOME: DAILY THOUGHT ===== -->
+                    <section class="quote-section">
+                        <div class="quote-label">A THOUGHT TO CARRY</div>
+
+                        <p class="quote">
+                            "Small steps every day lead to remarkable places."
+                        </p>
+
+                        <div class="quote-note">
+                            Progress is built in the ordinary moments.
+                        </div>
+                    </section>
+
+                    <!-- ===== HOME: FOUNDATION MODULES ===== -->
+                    <section class="foundations-section">
+
+                        <div class="foundation-head">
+                            <h2>Your foundations</h2>
+                            <span>EXPLORE</span>
+                        </div>
+
+                        <div class="foundation-grid">
+
+                            <!-- MOTION MODULE CARD -->
+                            <button
+                                class="module-card"
+                                type="button"
+                                data-navigate="motion"
+                            >
+                                <img
+                                    src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=85"
+                                    alt=""
+                                    loading="lazy"
+                                >
+                                <span class="module-content">
+                                    <span class="module-title">MOTION</span>
+                                    <span class="module-description">Strength in movement</span>
+                                </span>
+                            </button>
+
+                            <!-- NOURISH MODULE CARD -->
+                            <button
+                                class="module-card"
+                                type="button"
+                                data-navigate="nourish"
+                            >
+                                <img
+                                    src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=85"
+                                    alt=""
+                                    loading="lazy"
+                                >
+                                <span class="module-content">
+                                    <span class="module-title">NOURISH</span>
+                                    <span class="module-description">Fuel your growth</span>
+                                </span>
+                            </button>
+
+                            <!-- FORTUNE MODULE CARD -->
+                            <button
+                                class="module-card"
+                                type="button"
+                                data-navigate="fortune"
+                            >
+                                <img
+                                    src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=800&q=85"
+                                    alt=""
+                                    loading="lazy"
+                                >
+                                <span class="module-content">
+                                    <span class="module-title">FORTUNE</span>
+                                    <span class="module-description">Build your prosperity</span>
+                                </span>
+                            </button>
+
+                            <!-- RHYTHM MODULE CARD -->
+                            <button
+                                class="module-card"
+                                type="button"
+                                data-navigate="rhythm"
+                            >
+                                <img
+                                    src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=85"
+                                    alt=""
+                                    loading="lazy"
+                                >
+                                <span class="module-content">
+                                    <span class="module-title">RHYTHM</span>
+                                    <span class="module-description">Make room for what matters</span>
+                                </span>
+                            </button>
+
+                        </div>
+                    </section>
+
+                    <!-- ===== HOME: TODAY'S RHYTHM ===== -->
+                    <section class="today-section">
+
+                        <div class="today-top">
+                            <h2>Today's rhythm</h2>
+                            <span>YOUR DAY</span>
+                        </div>
+
+                        <div class="schedule-list" id="homeSchedule">
+
+                            <!-- Empty state until Rhythm integration -->
+                            <div class="schedule-empty">
+                                <p>Your day starts with one small step.</p>
+                                <span>Your activities will appear here.</span>
+                                <button type="button" data-navigate="rhythm">
+                                    OPEN RHYTHM <span aria-hidden="true">→</span>
+                                </button>
+                            </div>
+
+                        </div>
+                    </section>
+
+                </main>
+
+                <!-- ===== HOME: APP FOOTER ===== -->
+                <footer class="app-footer">
+                    <span>ASC<span>Ξ</span>ND</span>
+                </footer>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             MOTION SCREEN
+        ====================================== -->
+        <section id="motionScreen" class="screen" data-screen="motion" hidden>
+            <div class="placeholder-screen">
+                <button class="back-button" type="button" data-navigate="home">
+                    ← BACK HOME
+                </button>
+                <div class="placeholder-brand">ASC<span>Ξ</span>ND</div>
+                <h1>Motion</h1>
+                <p>Your movement and fitness space.</p>
+                <span class="coming-soon">MODULE IN DEVELOPMENT</span>
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             NOURISH SCREEN
+        ====================================== -->
+        <section id="nourishScreen" class="screen" data-screen="nourish" hidden>
+            <div class="placeholder-screen">
+                <button class="back-button" type="button" data-navigate="home">
+                    ← BACK HOME
+                </button>
+                <div class="placeholder-brand">ASC<span>Ξ</span>ND</div>
+                <h1>Nourish</h1>
+                <p>Your nutrition and wellness space.</p>
+                <span class="coming-soon">MODULE IN DEVELOPMENT</span>
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             FORTUNE SCREEN
+        ====================================== -->
+        <section id="fortuneScreen" class="screen" data-screen="fortune" hidden>
+            <div class="placeholder-screen">
+                <button class="back-button" type="button" data-navigate="home">
+                    ← BACK HOME
+                </button>
+                <div class="placeholder-brand">ASC<span>Ξ</span>ND</div>
+                <h1>Fortune</h1>
+                <p>Your financial growth space.</p>
+                <span class="coming-soon">MODULE IN DEVELOPMENT</span>
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             RHYTHM SCREEN
+        ====================================== -->
+        <section id="rhythmScreen" class="screen" data-screen="rhythm" hidden>
+            <div class="placeholder-screen">
+                <button class="back-button" type="button" data-navigate="home">
+                    ← BACK HOME
+                </button>
+                <div class="placeholder-brand">ASC<span>Ξ</span>ND</div>
+                <h1>Rhythm</h1>
+                <p>Your routines, schedules, and habits.</p>
+                <span class="coming-soon">MODULE IN DEVELOPMENT</span>
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             PROFILE SCREEN
+        ====================================== -->
+        <section id="profileScreen" class="screen" data-screen="profile" hidden>
+            <div class="placeholder-screen">
+                <button class="back-button" type="button" data-navigate="home">
+                    ← BACK HOME
+                </button>
+                <div class="placeholder-brand">ASC<span>Ξ</span>ND</div>
+                <h1>Profile</h1>
+                <p>Your personal space and preferences.</p>
+                <span class="coming-soon">MODULE IN DEVELOPMENT</span>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- ===== APPLICATION SCRIPTS ===== -->
+    <script src="js/navigation.js" defer></script>
+    <script src="js/home.js" defer></script>
+    <script src="js/app.js" defer></script>
+
+</body>
+</html>
+
