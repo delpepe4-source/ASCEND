@@ -146,57 +146,139 @@ const MotionModule = (() => {
        MOTION: WORKOUTS LANDING SCREEN
     ====================================== */
 
-    function renderWorkoutsHome() {
+    
+function renderWorkoutsHome() {
 
-        workoutsView.innerHTML = `
-            <header class="motion-workouts-header">
+    const categoryImages = {
+        upperBody:
+            "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=85",
 
-                <button
-                    class="motion-back-button"
-                    type="button"
-                    data-motion-action="back-to-motion"
-                >
-                    ← Back to Motion
-                </button>
+        lowerBody:
+            "https://www.anvilfitness.de/cdn/shop/files/Download_8.png?v=1773346270&width=1500",
 
-                <p class="motion-eyebrow">YOUR TRAINING SPACE</p>
+        core:
+            "https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=400&q=85",
 
-                <h1>Find your movement.</h1>
+        flexibility:
+            "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=85",
 
-                <p>
-                    Explore exercises, discover new movements,
-                    and build strength one session at a time.
-                </p>
+        conditioning:
+            "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=400&q=85",
 
-            </header>
+        warmUps:
+            "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&q=85"
+    };
 
-            <div class="motion-workouts-search">
+    const featuredCategory = categories.find(
+        category => category.id === "fullBody"
+    );
 
-                <input
-                    type="search"
-                    id="motionCategorySearch"
-                    placeholder="Search workout categories..."
-                    aria-label="Search workout categories"
-                >
+    const otherCategories = categories.filter(
+        category => category.id !== "fullBody"
+    );
 
+    workoutsView.innerHTML = `
+
+        <header class="motion-workouts-header">
+
+            <button
+                class="motion-back-button motion-workouts-back"
+                type="button"
+                data-motion-action="back-to-motion"
+                aria-label="Back to Motion"
+            >
+                ← <span>Back to Motion</span>
+            </button>
+
+            <div class="motion-workouts-eyebrow">
+                ASCEND / MOTION
             </div>
 
-            <section class="motion-category-section">
+            <h1>Find your movement.</h1>
 
-                <div class="motion-section-heading">
-                    <h2>Explore Categories</h2>
-                    <p>Find the right focus for your training.</p>
-                </div>
+            <p class="motion-workouts-subtitle">
+                Explore different ways to build strength and move better.
+            </p>
 
-                <div class="motion-category-grid" id="motionCategoryGrid">
+        </header>
 
-                    ${categories.map(category => `
-                        <button
-                            class="motion-category-card"
-                            type="button"
-                            data-motion-action="open-category"
-                            data-category-id="${category.id}"
-                        >
+        <label class="motion-workouts-search">
+
+            <span class="motion-search-icon" aria-hidden="true">⌕</span>
+
+            <input
+                type="search"
+                id="motionCategorySearch"
+                placeholder="Search movements..."
+                aria-label="Search workout categories"
+                autocomplete="off"
+            >
+
+        </label>
+
+        <section class="motion-category-section">
+
+            <div class="motion-section-heading">
+                EXPLORE CATEGORIES
+            </div>
+
+            <button
+                class="motion-category-card motion-featured-card"
+                type="button"
+                data-motion-action="open-category"
+                data-category-id="${featuredCategory.id}"
+            >
+
+                <img
+                    class="motion-featured-image"
+                    src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=85"
+                    alt="Athlete training in the gym"
+                    loading="eager"
+                >
+
+                <span class="motion-featured-content">
+
+                    <span class="motion-card-kicker">
+                        01 / TRAINING
+                    </span>
+
+                    <span class="motion-category-name">
+                        ${featuredCategory.name}
+                    </span>
+
+                    <span class="motion-category-description">
+                        Build strength from head to toe.
+                    </span>
+
+                    <span class="motion-card-arrow">↗</span>
+
+                </span>
+
+            </button>
+
+            <div class="motion-category-grid" id="motionCategoryGrid">
+
+                ${otherCategories.map(category => `
+
+                    <button
+                        class="motion-category-card motion-category-tile"
+                        type="button"
+                        data-motion-action="open-category"
+                        data-category-id="${category.id}"
+                    >
+
+                        <span class="motion-category-image">
+
+                            <img
+                                src="${categoryImages[category.id]}"
+                                alt="${category.name} workout"
+                                loading="lazy"
+                            >
+
+                        </span>
+
+                        <span class="motion-category-content">
+
                             <span class="motion-category-name">
                                 ${category.name}
                             </span>
@@ -205,49 +287,40 @@ const MotionModule = (() => {
                                 ${category.description}
                             </span>
 
-                            <span class="motion-card-arrow">→</span>
-                        </button>
-                    `).join("")}
+                        </span>
 
-                </div>
+                        <span class="motion-card-arrow">↗</span>
 
-                <p
-                    class="motion-category-empty"
-                    id="motionCategoryEmpty"
-                    hidden
-                >
-                    No matching categories found.
-                </p>
+                    </button>
 
-            </section>
+                `).join("")}
 
-            <section class="motion-browse-all">
+            </div>
 
-                <div>
-                    <p class="motion-eyebrow">EXPLORE</p>
-                    <h2>Looking for something specific?</h2>
-                    <p>Browse the complete exercise library.</p>
-                </div>
+            <p
+                class="motion-category-empty"
+                id="motionCategoryEmpty"
+                hidden
+            >
+                No matching categories found.
+            </p>
 
-                <button
-                    type="button"
-                    class="motion-browse-button"
-                    data-motion-action="open-category"
-                    data-category-id="all"
-                >
-                    Browse all exercises →
-                </button>
+        </section>
 
-            </section>
-        `;
+        <footer class="motion-workouts-footer">
+            ASCΞND
+        </footer>
 
-        const searchInput = workoutsView.querySelector(
-            "#motionCategorySearch"
-        );
+    `;
 
-        searchInput.addEventListener("input", handleCategorySearch);
+    const searchInput = workoutsView.querySelector(
+        "#motionCategorySearch"
+    );
 
-    }
+    searchInput.addEventListener("input", handleCategorySearch);
+
+}
+
 
     /* =====================================
        MOTION: CATEGORY SEARCH
