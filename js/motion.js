@@ -697,11 +697,7 @@ async function renderExerciseBrowser(initialQuery = "") {
     <p class="motion-workouts-subtitle">
         Explore movements and find your next exercise.
     </p>
-
-                <h1>${title}</h1>
-
-                <p>Explore movements and find your next exercise.</p>
-
+                
             </header>
 
             <div class="motion-exercise-list" id="motionExerciseList">
