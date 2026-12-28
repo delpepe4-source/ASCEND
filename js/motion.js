@@ -294,16 +294,18 @@ async function renderExerciseBrowser(initialQuery = "") {
     workoutsView.innerHTML = `
         <header class="motion-workouts-header">
 
-            <button
-                class="motion-back-button"
-                type="button"
-                data-motion-action="open-workouts"
-                aria-label="Back to Workouts"
-            >‹</button>
+    <div class="motion-workouts-top">
+        <button
+            class="motion-back-button motion-workouts-back"
+            type="button"
+            data-motion-action="open-workouts"
+            aria-label="Back to Workouts"
+        >‹</button>
 
-            <div class="motion-workouts-eyebrow">
-                ASCEND / EXERCISE LIBRARY
-            </div>
+        <div class="motion-workouts-eyebrow">
+            ASCEND / EXERCISE LIBRARY
+        </div>
+    </div>
 
             <h1>Find your movement.</h1>
 
