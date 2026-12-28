@@ -586,7 +586,13 @@ async function renderExerciseBrowser(initialQuery = "") {
                     : "";
 
                 return `
-                    <article class="motion-exercise-card">
+                    <article
+    class="motion-exercise-card"
+    role="button"
+    tabindex="0"
+    data-motion-action="open-exercise"
+    data-exercise-id="${escapeHTML(exercise.id)}"
+>
 
                         ${imageUrl ? `
                             <div class="motion-exercise-thumb">
@@ -796,13 +802,7 @@ async function renderExerciseBrowser(initialQuery = "") {
             }
 
             listElement.innerHTML = exercises.map(exercise => `
-                <article
-    class="motion-exercise-card"
-    role="button"
-    tabindex="0"
-    data-motion-action="open-exercise"
-    data-exercise-id="${escapeHTML(exercise.id)}"
->
+                <article class="motion-exercise-card">
 
                     <div class="motion-exercise-card-content">
                         <h3>${escapeHTML(exercise.name || "Untitled Exercise")}</h3>
