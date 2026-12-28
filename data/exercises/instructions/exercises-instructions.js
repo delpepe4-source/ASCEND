@@ -3807,7 +3807,7 @@ window.ExerciseInstructions.conditioning = {
       "2. Begin with a partial range of motion or use assistance if the full exercise is too difficult.",
       "3. Avoid hyperextending your lower back or dropping into the bottom position."
     ]
-};
+  },
 
   "glute-squeeze": {
     startingPosition: [
@@ -5703,7 +5703,7 @@ window.ExerciseInstructions.conditioning = {
       "2. Avoid letting your hips sag or rise excessively.",
       "3. Slow down or elevate your hands if you cannot maintain proper form."
     ]
-};
+},
 "muscle-up": {
   startingPosition: [
     "1. Grip the pull-up bar with both hands slightly wider than shoulder-width.",
