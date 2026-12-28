@@ -1,0 +1,688 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASCEND — Rhythm</title>
+
+  <!-- ===== TEMPORARY: FONT IMPORTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ===== TEMPORARY: RHYTHM STYLES ===== -->
+  <style>
+    :root {
+      --background: #101211;
+      --surface: #191d1a;
+      --ivory: #f5f4ee;
+      --muted: #c4c7c0;
+      --green: #758c78;
+      --gold: #c5a66b;
+      --line: rgba(255,255,255,.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--background);
+      color: var(--ivory);
+      font-family: 'DM Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 28px 22px 50px;
+    }
+
+    /* ===== TEMPORARY: HEADER ===== */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .brand-subtitle {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9px;
+      letter-spacing: 2px;
+    }
+
+    .profile-icon {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--ivory);
+    }
+
+    .profile-icon svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+    }
+
+    /* ===== TEMPORARY: PAGE INTRODUCTION ===== */
+    .page-intro {
+      margin-bottom: 25px;
+    }
+
+    .page-intro h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 27px;
+      font-weight: 600;
+      letter-spacing: -.8px;
+    }
+
+    .page-intro p {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* ===== TEMPORARY: HERO ===== */
+    .hero {
+      position: relative;
+      min-height: 235px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      padding: 25px;
+      margin-bottom: 32px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background:
+        linear-gradient(0deg, rgba(10,13,11,.92), rgba(10,13,11,.08)),
+        url("https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=85")
+        center 45% / cover;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      color: var(--green);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero h2 {
+      margin-top: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: -.8px;
+    }
+
+    .hero p {
+      max-width: 330px;
+      margin-top: 8px;
+      color: rgba(245,244,238,.82);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    /* ===== TEMPORARY: SECTION HEADINGS ===== */
+    .section {
+      margin-bottom: 32px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .section-heading h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .section-heading span {
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    /* ===== TEMPORARY: TODAY'S SCHEDULE ===== */
+    .schedule-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .schedule-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--background);
+    }
+
+    .schedule-time {
+      min-width: 76px;
+      color: var(--ivory);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .schedule-divider {
+      width: 2px;
+      height: 39px;
+      border-radius: 2px;
+      background: #555a53;
+    }
+
+    .schedule-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .schedule-info h4 {
+      color: var(--ivory);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .schedule-info p {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .schedule-category {
+      color: var(--muted);
+      font-size: 9px;
+      white-space: nowrap;
+    }
+
+    /* ===== TEMPORARY: UPCOMING SCHEDULES ===== */
+    .upcoming-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 15px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .upcoming-date {
+      width: 43px;
+      min-width: 43px;
+      text-align: center;
+    }
+
+    .upcoming-date span {
+      display: block;
+      color: var(--muted);
+      font-size: 9px;
+      letter-spacing: 1px;
+    }
+
+    .upcoming-date strong {
+      display: block;
+      margin-top: 3px;
+      color: var(--ivory);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .upcoming-info {
+      flex: 1;
+    }
+
+    .upcoming-info h4 {
+      color: var(--ivory);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .upcoming-info p {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .upcoming-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* ===== TEMPORARY: CALENDAR ===== */
+    .calendar-card {
+      padding: 19px 16px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--background);
+    }
+
+    .calendar-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .calendar-header h4 {
+      color: var(--ivory);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .calendar-header span {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 9px 4px;
+      text-align: center;
+    }
+
+    .weekday {
+      padding-bottom: 8px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 600;
+    }
+
+    .day {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 31px;
+      height: 31px;
+      margin: 0 auto;
+      border-radius: 50%;
+      color: var(--ivory);
+      font-size: 11px;
+    }
+
+    .day.muted-day {
+      color: #626760;
+    }
+
+    .day.selected {
+      background: var(--ivory);
+      color: var(--background);
+      font-weight: 700;
+    }
+
+    .day.has-event::after {
+      position: absolute;
+      bottom: -4px;
+      left: 50%;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--muted);
+      content: "";
+      transform: translateX(-50%);
+    }
+
+    .day.has-event.gold-dot::after {
+      background: var(--gold);
+    }
+
+    .calendar-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 22px;
+      padding-top: 15px;
+      border-top: 1px solid var(--line);
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    .legend-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--muted);
+    }
+
+    .legend-dot.gold {
+      background: var(--gold);
+    }
+
+    .legend-dot.ivory {
+      width: 8px;
+      height: 8px;
+      background: var(--ivory);
+    }
+
+    /* ===== TEMPORARY: SCHEDULE MANAGER ===== */
+    .manager-card {
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--background);
+    }
+
+    .manager-card h3 {
+      color: var(--ivory);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    .manager-card p {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .add-button {
+      width: 100%;
+      margin-top: 19px;
+      padding: 13px 15px;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 9px;
+      background: var(--surface);
+      color: var(--ivory);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* ===== TEMPORARY: FOOTER ===== */
+    .footer {
+      margin-top: 42px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-align: center;
+    }
+
+    /* ===== TEMPORARY: RESPONSIVE STYLES ===== */
+    @media (max-width: 420px) {
+      .page {
+        padding: 23px 17px 40px;
+      }
+
+      .hero {
+        min-height: 215px;
+        padding: 20px;
+      }
+
+      .hero h2 {
+        font-size: 27px;
+      }
+
+      .schedule-time {
+        min-width: 68px;
+        font-size: 10px;
+      }
+
+      .schedule-category {
+        font-size: 8px;
+      }
+
+      .calendar-grid {
+        gap: 8px 2px;
+      }
+
+      .day {
+        width: 29px;
+        height: 29px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== TEMPORARY: RHYTHM PAGE ===== -->
+  <main class="page">
+
+    <!-- ===== TEMPORARY: HEADER ===== -->
+    <header class="header">
+      <div>
+        <div class="brand">ASCΞND</div>
+        <div class="brand-subtitle">PERSONAL GROWTH SYSTEM</div>
+      </div>
+
+      <div class="profile-icon" aria-label="Profile">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="3.5"></circle>
+          <path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"></path>
+        </svg>
+      </div>
+    </header>
+
+    <!-- ===== TEMPORARY: PAGE INTRODUCTION ===== -->
+    <section class="page-intro">
+      <h1>Rhythm</h1>
+      <p>Plan your time. Find your flow.</p>
+    </section>
+
+    <!-- ===== TEMPORARY: HERO SECTION ===== -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">MAKE EVERY DAY COUNT</div>
+        <h2>Own your time.</h2>
+        <p>Your schedule, events, and plans — organized in one place.</p>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: TODAY'S SCHEDULE ===== -->
+    <section class="section">
+      <div class="section-heading">
+        <h3>Today's Schedule</h3>
+        <span>DEC 27</span>
+      </div>
+
+      <div class="schedule-list">
+        <article class="schedule-card">
+          <div class="schedule-time">07:00 AM</div>
+          <div class="schedule-divider"></div>
+          <div class="schedule-info">
+            <h4>Morning Workout</h4>
+            <p>Motion · 1 hour</p>
+          </div>
+          <span class="schedule-category">Motion</span>
+        </article>
+
+        <article class="schedule-card">
+          <div class="schedule-time">12:00 PM</div>
+          <div class="schedule-divider"></div>
+          <div class="schedule-info">
+            <h4>Meal Preparation</h4>
+            <p>Nourish · 30 min</p>
+          </div>
+          <span class="schedule-category">Nourish</span>
+        </article>
+
+        <article class="schedule-card">
+          <div class="schedule-time">03:00 PM</div>
+          <div class="schedule-divider"></div>
+          <div class="schedule-info">
+            <h4>Personal Appointment</h4>
+            <p>Personal · 1 hour</p>
+          </div>
+          <span class="schedule-category">Personal</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: UPCOMING SCHEDULES ===== -->
+    <section class="section">
+      <div class="section-heading">
+        <h3>Coming Up</h3>
+        <span>UPCOMING</span>
+      </div>
+
+      <div>
+        <article class="upcoming-card">
+          <div class="upcoming-date">
+            <span>MON</span>
+            <strong>28</strong>
+          </div>
+          <div class="upcoming-info">
+            <h4>Doctor's Appointment</h4>
+            <p>10:00 AM · Personal</p>
+          </div>
+          <div class="upcoming-dot"></div>
+        </article>
+
+        <article class="upcoming-card">
+          <div class="upcoming-date">
+            <span>TUE</span>
+            <strong>29</strong>
+          </div>
+          <div class="upcoming-info">
+            <h4>Project Meeting</h4>
+            <p>02:00 PM · Work</p>
+          </div>
+          <div class="upcoming-dot"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: CALENDAR ===== -->
+    <section class="section">
+      <div class="section-heading">
+        <h3>Calendar</h3>
+        <span>YOUR MONTH</span>
+      </div>
+
+      <div class="calendar-card">
+        <div class="calendar-header">
+          <h4>December 2026</h4>
+          <span>‹ &nbsp;&nbsp; ›</span>
+        </div>
+
+        <div class="calendar-grid">
+          <div class="weekday">SUN</div>
+          <div class="weekday">MON</div>
+          <div class="weekday">TUE</div>
+          <div class="weekday">WED</div>
+          <div class="weekday">THU</div>
+          <div class="weekday">FRI</div>
+          <div class="weekday">SAT</div>
+
+          <div class="day muted-day">29</div>
+          <div class="day muted-day">30</div>
+          <div class="day">1</div>
+          <div class="day">2</div>
+          <div class="day">3</div>
+          <div class="day">4</div>
+          <div class="day">5</div>
+
+          <div class="day">6</div>
+          <div class="day">7</div>
+          <div class="day">8</div>
+          <div class="day">9</div>
+          <div class="day">10</div>
+          <div class="day">11</div>
+          <div class="day">12</div>
+
+          <div class="day">13</div>
+          <div class="day">14</div>
+          <div class="day">15</div>
+          <div class="day">16</div>
+          <div class="day">17</div>
+          <div class="day">18</div>
+          <div class="day">19</div>
+
+          <div class="day">20</div>
+          <div class="day">21</div>
+          <div class="day">22</div>
+          <div class="day">23</div>
+          <div class="day">24</div>
+          <div class="day">25</div>
+          <div class="day">26</div>
+
+          <div class="day selected">27</div>
+          <div class="day has-event">28</div>
+          <div class="day has-event gold-dot">29</div>
+          <div class="day has-event">30</div>
+          <div class="day">31</div>
+          <div class="day muted-day">1</div>
+          <div class="day muted-day">2</div>
+        </div>
+
+        <div class="calendar-legend">
+          <div class="legend-item">
+            <span class="legend-dot"></span>
+            Scheduled
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot gold"></span>
+            Upcoming
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot ivory"></span>
+            Selected
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: SCHEDULE MANAGER ===== -->
+    <section class="section">
+      <div class="section-heading">
+        <h3>Schedule Manager</h3>
+      </div>
+
+      <div class="manager-card">
+        <h3>Manage your time.</h3>
+        <p>Keep your plans organized and make room for the things that matter.</p>
+        <button class="add-button" type="button">＋ Add New Schedule</button>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: FOOTER ===== -->
+    <footer class="footer">
+      ASCΞND
+    </footer>
+
+  </main>
+</body>
+</html>
