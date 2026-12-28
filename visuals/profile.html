@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASCEND — Profile</title>
+
+  <!-- ===== TEMPORARY: FONT IMPORTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ===== TEMPORARY: PROFILE STYLES ===== -->
+  <style>
+    :root {
+      --background: #101211;
+      --surface: #191d1a;
+      --ivory: #f5f4ee;
+      --muted: #c4c7c0;
+      --green: #758c78;
+      --gold: #c5a66b;
+      --line: rgba(255,255,255,.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--background);
+      color: var(--ivory);
+      font-family: 'DM Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 620px;
+      margin: 0 auto;
+      padding: 28px 22px 50px;
+    }
+
+    /* ===== TEMPORARY: HEADER ===== */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 38px;
+    }
+
+    .brand {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .brand-subtitle {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9px;
+      letter-spacing: 2px;
+    }
+
+    .profile-icon {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--ivory);
+    }
+
+    .profile-icon svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+    }
+
+    /* ===== TEMPORARY: PAGE INTRODUCTION ===== */
+    .page-intro {
+      margin-bottom: 30px;
+    }
+
+    .page-intro h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 27px;
+      font-weight: 600;
+      letter-spacing: -.8px;
+    }
+
+    .page-intro p {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* ===== TEMPORARY: PROFILE IDENTITY ===== */
+    .profile-identity {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 34px 20px;
+      margin-bottom: 32px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: var(--background);
+      text-align: center;
+    }
+
+    .profile-avatar {
+      width: 94px;
+      height: 94px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 17px;
+      border: 1px solid rgba(245,244,238,.35);
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--ivory);
+    }
+
+    .profile-avatar svg {
+      width: 39px;
+      height: 39px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.2;
+    }
+
+    .profile-name {
+      color: var(--ivory);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -.4px;
+    }
+
+    .profile-label {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* ===== TEMPORARY: PROFILE MENU ===== */
+    .menu-section {
+      margin-bottom: 30px;
+    }
+
+    .section-heading {
+      margin-bottom: 14px;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .profile-menu {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--background);
+    }
+
+    .profile-menu button {
+      width: 100%;
+      min-height: 61px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 0 17px;
+      border: none;
+      border-bottom: 1px solid var(--line);
+      background: transparent;
+      color: var(--ivory);
+      font-family: 'DM Sans', sans-serif;
+      text-align: left;
+    }
+
+    .profile-menu button:last-child {
+      border-bottom: none;
+    }
+
+    .menu-icon {
+      width: 20px;
+      height: 20px;
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+    }
+
+    .menu-icon svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .profile-menu span {
+      flex: 1;
+      color: var(--ivory);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .menu-arrow {
+      color: var(--muted);
+      font-size: 19px;
+      font-weight: 300;
+    }
+
+    /* ===== TEMPORARY: FOOTER ===== */
+    .footer {
+      margin-top: 45px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-align: center;
+    }
+
+    /* ===== TEMPORARY: RESPONSIVE STYLES ===== */
+    @media (max-width: 420px) {
+      .page {
+        padding: 23px 17px 40px;
+      }
+
+      .profile-identity {
+        padding: 30px 18px;
+      }
+
+      .profile-avatar {
+        width: 86px;
+        height: 86px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== TEMPORARY: PROFILE PAGE ===== -->
+  <main class="page">
+
+    <!-- ===== TEMPORARY: HEADER ===== -->
+    <header class="header">
+      <div>
+        <div class="brand">ASCΞND</div>
+        <div class="brand-subtitle">PERSONAL GROWTH SYSTEM</div>
+      </div>
+
+      <div class="profile-icon" aria-label="Profile">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="3.5"></circle>
+          <path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"></path>
+        </svg>
+      </div>
+    </header>
+
+    <!-- ===== TEMPORARY: PAGE INTRODUCTION ===== -->
+    <section class="page-intro">
+      <h1>Profile</h1>
+      <p>Your space. Your preferences. Your journey.</p>
+    </section>
+
+    <!-- ===== TEMPORARY: PROFILE IDENTITY ===== -->
+    <section class="profile-identity">
+      <div class="profile-avatar">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="3.5"></circle>
+          <path d="M4.5 21c.5-4.4 3.2-7 7.5-7s7 2.6 7.5 7"></path>
+        </svg>
+      </div>
+
+      <h2 class="profile-name">Your Name</h2>
+      <p class="profile-label">Your personal space</p>
+    </section>
+
+    <!-- ===== TEMPORARY: PERSONAL MENU ===== -->
+    <section class="menu-section">
+      <h3 class="section-heading">Personal</h3>
+
+      <div class="profile-menu">
+        <button type="button">
+          <div class="menu-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="3"></circle>
+              <path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"></path>
+            </svg>
+          </div>
+          <span>About Me</span>
+          <div class="menu-arrow">›</div>
+        </button>
+
+        <button type="button">
+          <div class="menu-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="m3 10 9-7 9 7"></path>
+              <path d="M5 9v11h14V9"></path>
+              <path d="M9 20v-6h6v6"></path>
+            </svg>
+          </div>
+          <span>Home</span>
+          <div class="menu-arrow">›</div>
+        </button>
+
+        <button type="button">
+          <div class="menu-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path>
+              <path d="M10 21h4"></path>
+            </svg>
+          </div>
+          <span>Notifications</span>
+          <div class="menu-arrow">›</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: SETTINGS MENU ===== -->
+    <section class="menu-section">
+      <h3 class="section-heading">Preferences</h3>
+
+      <div class="profile-menu">
+        <button type="button">
+          <div class="menu-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.7 2.9-.2-.1a1.7 1.7 0 0 0-1.8.1l-.2.1h-3.4l-.1-.2a1.7 1.7 0 0 0-1.6-1l-.2.1-3-1.7.1-.2a1.7 1.7 0 0 0-.1-1.8l-.1-.2v-3.4l.2-.1a1.7 1.7 0 0 0 1-1.6l-.1-.2 1.7-3 .2.1a1.7 1.7 0 0 0 1.8-.1l.2-.1h3.4l.1.2a1.7 1.7 0 0 0 1.6 1l.2-.1 3 1.7-.1.2a1.7 1.7 0 0 0 .1 1.8l.1.2v3.4z"></path>
+            </svg>
+          </div>
+          <span>General Settings</span>
+          <div class="menu-arrow">›</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: ABOUT MENU ===== -->
+    <section class="menu-section">
+      <h3 class="section-heading">About</h3>
+
+      <div class="profile-menu">
+        <button type="button">
+          <div class="menu-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 11v5"></path>
+              <path d="M12 8h.01"></path>
+            </svg>
+          </div>
+          <span>About ASCEND</span>
+          <div class="menu-arrow">›</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== TEMPORARY: FOOTER ===== -->
+    <footer class="footer">
+      ASCΞND
+    </footer>
+
+  </main>
+</body>
+</html>
