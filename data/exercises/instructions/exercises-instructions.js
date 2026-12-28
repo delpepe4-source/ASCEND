@@ -9925,4 +9925,4 @@ window.ExerciseInstructions.conditioning = {
     "2. Use a lighter weight than a standard curl if needed to control the rotation.",
     "3. Rotate your wrists smoothly without forcing them into an uncomfortable position."
   ]
-},
+};
