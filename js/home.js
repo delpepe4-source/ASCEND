@@ -1,5 +1,4 @@
 
-
 /* =====================================
    ASCEND: HOME MODULE
 ===================================== */
@@ -35,36 +34,7 @@ const HomeModule = (() => {
 
     function initializeHome() {
 
-        initializeModuleCards();
         initializeSchedule();
-
-    }
-
-    /* =====================================
-       HOME: MODULE CARDS
-    ====================================== */
-
-    function initializeModuleCards() {
-
-        const moduleCards = document.querySelectorAll(
-            "#homeScreen .module-card"
-        );
-
-        moduleCards.forEach(card => {
-
-            card.addEventListener("click", () => {
-
-                const destination = card.dataset.navigate;
-
-                if (!destination) return;
-
-                if (typeof NavigationModule !== "undefined") {
-                    NavigationModule.showScreen(destination);
-                }
-
-            });
-
-        });
 
     }
 
