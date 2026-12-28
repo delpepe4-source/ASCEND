@@ -1,1 +1,271 @@
 
+/* =====================================
+   HOME SCREEN: HEADER
+===================================== */
+
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* =====================================
+   HOME SCREEN: FEATURE PANEL
+===================================== */
+
+.music-panel {
+    position: relative;
+    height: 330px;
+    overflow: hidden;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    background: #222;
+}
+
+.music-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.88;
+}
+
+.music-panel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(9, 12, 10, 0.92) 0%,
+        rgba(9, 12, 10, 0.15) 70%,
+        rgba(9, 12, 10, 0.08) 100%
+    );
+    pointer-events: none;
+}
+
+.music-content {
+    position: absolute;
+    z-index: 2;
+    right: 22px;
+    bottom: 23px;
+    left: 22px;
+}
+
+.music-track {
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.music-artist {
+    margin-top: 5px;
+    color: #e0e2dc;
+    font-size: 13px;
+}
+
+.music-controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 18px;
+    color: white;
+    font-size: 21px;
+}
+
+.music-play {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+/* =====================================
+   HOME SCREEN: DAILY THOUGHT
+===================================== */
+
+.quote-section {
+    padding: 8px 3px 30px;
+}
+
+.quote-label {
+    margin-bottom: 13px;
+    color: #aeb5ab;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+.quote {
+    color: var(--ivory);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 300;
+    line-height: 1.55;
+    letter-spacing: -0.4px;
+}
+
+.quote-note {
+    margin-top: 12px;
+    color: #c0c4bb;
+    font-size: 12px;
+}
+
+/* =====================================
+   HOME SCREEN: FOUNDATION MODULES
+===================================== */
+
+.foundation-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0 17px;
+}
+
+.foundation-head h2,
+.today-top h2 {
+    color: var(--ivory);
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: -0.5px;
+}
+
+.foundation-head > span,
+.today-top > span {
+    color: #b6b9b2;
+    font-size: 11px;
+}
+
+.foundation-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.module-card {
+    position: relative;
+    height: 185px;
+    overflow: hidden;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: var(--surface-raised);
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.module-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.83;
+    transition: transform 0.5s ease;
+}
+
+.module-card:active img {
+    transform: scale(1.04);
+}
+
+.module-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 11, 9, 0.9) 0%,
+        rgba(8, 11, 9, 0.08) 75%
+    );
+    pointer-events: none;
+}
+
+.module-content {
+    position: absolute;
+    z-index: 2;
+    bottom: 16px;
+    left: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.module-title {
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.module-description {
+    margin-top: 4px;
+    color: #e0e2dc;
+    font-size: 11px;
+}
+
+/* =====================================
+   HOME SCREEN: TODAY'S RHYTHM
+===================================== */
+
+.today-section {
+    margin-top: 34px;
+}
+
+.today-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.schedule-list {
+    border-top: 1px solid var(--line);
+}
+
+.schedule-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 22px 4px;
+    border-bottom: 1px solid var(--line);
+}
+
+.schedule-empty p {
+    color: var(--ivory);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.schedule-empty > span {
+    color: var(--muted-soft);
+    font-size: 11px;
+}
+
+.schedule-empty button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--green-light);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+}
+
