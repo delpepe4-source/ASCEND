@@ -299,12 +299,15 @@ const MotionModule = (() => {
 
     function openCategory(categoryId) {
 
-        if (!window.ExerciseLibrary || !window.ExerciseCategoryMap) {
-            showWorkoutError(
-                "The exercise library is not available yet. Please try again."
-            );
-            return;
-        }
+        if (
+    typeof ExerciseLibrary === "undefined" ||
+    typeof ExerciseCategoryMap === "undefined"
+) {
+    showWorkoutError(
+        "The exercise library is not available yet. Please try again."
+    );
+    return;
+}
 
         if (categoryId === "all") {
             renderExerciseList("all", "All Exercises");
