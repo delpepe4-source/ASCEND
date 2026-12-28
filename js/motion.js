@@ -71,19 +71,26 @@ const MotionModule = (() => {
        MOTION: INITIALIZE CONTENT
     ====================================== */
 
-    function initializeMotion() {
+function initializeMotion() {
 
-        workoutsView = document.createElement("section");
-        workoutsView.className = "page motion-page motion-workouts-page";
-        workoutsView.id = "motionWorkoutsView";
-        workoutsView.hidden = true;
+    workoutsView = document.createElement("section");
+    workoutsView.className = "page motion-page motion-workouts-page";
+    workoutsView.id = "motionWorkoutsView";
+    workoutsView.hidden = true;
 
-        motionScreen.appendChild(workoutsView);
+    motionScreen.appendChild(workoutsView);
 
-        motionScreen.addEventListener("click", handleMotionAction);
+    motionScreen.addEventListener("click", handleMotionAction);
+    motionScreen.addEventListener("keydown", handleMotionKeyboard);
 
-    }
+    window.ExerciseDetailModule.init(
+        motionScreen,
+        () => {
+            workoutsView.hidden = false;
+        }
+    );
 
+}
     /* =====================================
        MOTION: ACTION HANDLER
     ====================================== */
