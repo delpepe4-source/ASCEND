@@ -95,7 +95,8 @@ function initializeMotion() {
        MOTION: ACTION HANDLER
     ====================================== */
 
-    function handleMotionAction(event) {
+    
+function handleMotionAction(event) {
 
     const actionElement = event.target.closest("[data-motion-action]");
 
@@ -125,7 +126,45 @@ function initializeMotion() {
         return;
     }
 
+    if (action === "open-exercise") {
+        openExercise(actionElement.dataset.exerciseId);
+        return;
+    }
+
 }
+
+function openExercise(exerciseId) {
+
+    if (!exerciseId || !window.ExerciseDetailModule) {
+        return;
+    }
+
+    workoutsView.hidden = true;
+
+    window.ExerciseDetailModule.open(exerciseId);
+
+}
+
+function handleMotionKeyboard(event) {
+
+    if (event.key !== "Enter" && event.key !== " ") {
+        return;
+    }
+
+    const exerciseCard = event.target.closest(
+        '[data-motion-action="open-exercise"]'
+    );
+
+    if (!exerciseCard || !motionScreen.contains(exerciseCard)) {
+        return;
+    }
+
+    event.preventDefault();
+
+    openExercise(exerciseCard.dataset.exerciseId);
+
+}
+
 
     /* =====================================
        MOTION: VIEW NAVIGATION
