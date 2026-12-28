@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASCEND — Find your movement</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #101211;
+  --surface: #191d1a;
+  --surface-raised: #242824;
+
+  --ivory: #f5f4ee;
+  --muted: #c4c7c0;
+  --muted-soft: #aeb5ab;
+
+  --green: #758c78;
+  --green-light: #a7b5a8;
+
+  --line: rgba(255,255,255,.12);
+
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --page-width: 620px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 28px 22px 24px;
+  background: var(--bg);
+  color: var(--ivory);
+  font-family: var(--font-body);
+}
+
+.page {
+  width: 100%;
+  max-width: var(--page-width);
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.header {
+  margin-bottom: 25px;
+}
+
+.eyebrow,
+.section-label {
+  color: var(--muted-soft);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-family: var(--font-heading);
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -.9px;
+  line-height: 1.25;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* SEARCH */
+
+.search {
+  height: 48px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  margin-bottom: 23px;
+
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.search-icon {
+  color: var(--muted-soft);
+  font-size: 19px;
+  line-height: 1;
+}
+
+.search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ivory);
+  font-family: var(--font-body);
+  font-size: 13px;
+}
+
+.search input::placeholder {
+  color: var(--muted-soft);
+  opacity: .8;
+}
+
+/* SECTION LABEL */
+
+.section-label {
+  margin-bottom: 13px;
+}
+
+/* FEATURED CARD */
+
+.featured {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: 190px;
+  overflow: hidden;
+  padding: 23px;
+  margin-bottom: 13px;
+
+  background: linear-gradient(
+    115deg,
+    #252927 0%,
+    #1c201e 55%,
+    #191d1a 100%
+  );
+
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.featured-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  opacity: .88;
+  filter: saturate(.55);
+}
+
+.featured::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(16,18,17,.92) 0%,
+    rgba(16,18,17,.58) 48%,
+    rgba(16,18,17,.08) 100%
+  );
+}
+
+.featured-content {
+  max-width: 280px;
+}
+
+.card-kicker {
+  margin-bottom: 8px;
+  color: var(--green-light);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+}
+
+.featured h2 {
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -.5px;
+}
+
+.featured p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.arrow {
+  display: inline-block;
+  margin-top: 13px;
+  color: var(--ivory);
+  font-size: 17px;
+}
+
+/* CATEGORY GRID */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.category-card {
+  min-width: 0;
+  min-height: 108px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 13px;
+
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  transition:
+    background .2s ease,
+    border-color .2s ease;
+}
+
+.category-card:hover {
+  background: var(--surface-raised);
+  border-color: rgba(255,255,255,.18);
+}
+
+.tile-image {
+  flex: 0 0 68px;
+  width: 68px;
+  height: 68px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--surface-raised);
+}
+
+.tile-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(.65);
+}
+
+.tile-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.tile-content h3 {
+  color: var(--ivory);
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.tile-content p {
+  margin-top: 5px;
+  color: var(--muted-soft);
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.tile-arrow {
+  align-self: flex-end;
+  margin-left: auto;
+  color: var(--green-light);
+  font-size: 14px;
+}
+
+.category-card.hidden {
+  display: none;
+}
+
+/* FOOTER */
+
+.footer {
+  margin-top: 28px;
+  padding-top: 16px;
+
+  border-top: 1px solid var(--line);
+
+  color: var(--muted-soft);
+  text-align: center;
+
+  font-family: var(--font-heading);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+/* MOBILE */
+
+@media (max-width: 390px) {
+  body {
+    padding: 25px 15px 20px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .category-grid {
+    gap: 9px;
+  }
+
+  .category-card {
+    min-height: 98px;
+    gap: 9px;
+    padding: 10px;
+  }
+
+  .tile-image {
+    flex-basis: 56px;
+    width: 56px;
+    height: 58px;
+  }
+
+  .tile-content h3 {
+    font-size: 10px;
+  }
+
+  .tile-content p {
+    font-size: 9px;
+  }
+}
+</style>
+</head>
+
+<body>
+<main class="page">
+
+  <header class="header">
+    <div class="eyebrow">ASCEND / MOTION</div>
+
+    <h1>Find your movement.</h1>
+
+    <p class="subtitle">
+      Explore different ways to build strength and move better.
+    </p>
+  </header>
+
+  <label class="search">
+    <span class="search-icon">⌕</span>
+    <input
+      id="categorySearch"
+      type="search"
+      placeholder="Search movements..."
+      autocomplete="off"
+    >
+  </label>
+
+  <div class="section-label">EXPLORE CATEGORIES</div>
+
+  <article class="featured">
+    <img
+      class="featured-image"
+      src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=85"
+      alt="Athlete training in the gym"
+    >
+
+    <div class="featured-content">
+      <div class="card-kicker">01 / TRAINING</div>
+      <h2>Full Body</h2>
+      <p>Build strength from head to toe.</p>
+      <span class="arrow">↗</span>
+    </div>
+  </article>
+
+  <section class="category-grid" id="categoryGrid">
+
+    <article class="category-card" data-category="upper body">
+      <div class="tile-image">
+        <img
+          src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=85"
+          alt="Upper body strength training"
+        >
+      </div>
+
+      <div class="tile-content">
+        <h3>Upper Body</h3>
+        <p>Strengthen your upper frame.</p>
+      </div>
+
+      <span class="tile-arrow">↗</span>
+    </article>
+
+    <article class="category-card" data-category="lower body">
+      <div class="tile-image">
+        <img
+          src="https://www.anvilfitness.de/cdn/shop/files/Download_8.png?v=1773346270&width=1500"
+          alt="Male athlete performing a leg press"
+        >
+      </div>
+
+      <div class="tile-content">
+        <h3>Lower Body</h3>
+        <p>Build powerful legs.</p>
+      </div>
+
+      <span class="tile-arrow">↗</span>
+    </article>
+
+    <article class="category-card" data-category="core">
+      <div class="tile-image">
+        <img
+          src="https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=400&q=85"
+          alt="Core training"
+        >
+      </div>
+
+      <div class="tile-content">
+        <h3>Core</h3>
+        <p>Build stability and control.</p>
+      </div>
+
+      <span class="tile-arrow">↗</span>
+    </article>
+
+    <article class="category-card" data-category="flexibility">
+      <div class="tile-image">
+        <img
+          src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=85"
+          alt="Flexibility training"
+        >
+      </div>
+
+      <div class="tile-content">
+        <h3>Flexibility</h3>
+        <p>Move with greater freedom.</p>
+      </div>
+
+      <span class="tile-arrow">↗</span>
+    </article>
+
+    <article class="category-card" data-category="conditioning">
+      <div class="tile-image">
+        <img
+          src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=400&q=85"
+          alt="Conditioning workout"
+        >
+      </div>
+
+      <div class="tile-content">
+        <h3>Conditioning</h3>
+        <p>Improve endurance and stamina.</p>
+      </div>
+
+      <span class="tile-arrow">↗</span>
+    </article>
+
+    <article class="category-card" data-category="warm up activation">
+      <div class="tile-image">
+        <img
+          src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&q=85"
+          alt="Warm-up and activation"
+        >
+      </div>
+
+      <div class="tile-content">
+        <h3>Warm-up / Activation</h3>
+        <p>Prepare your body to move.</p>
+      </div>
+
+      <span class="tile-arrow">↗</span>
+    </article>
+
+  </section>
+
+  <footer class="footer">ASCΞND</footer>
+
+</main>
+
+<script>
+const searchInput = document.getElementById("categorySearch");
+const categoryCards = document.querySelectorAll(".category-card");
+
+searchInput.addEventListener("input", () => {
+  const query = searchInput.value.trim().toLowerCase();
+
+  categoryCards.forEach(card => {
+    const category = card.dataset.category || "";
+    const title = card.querySelector("h3").textContent.toLowerCase();
+    const description = card.querySelector("p").textContent.toLowerCase();
+
+    const matches =
+      category.includes(query) ||
+      title.includes(query) ||
+      description.includes(query);
+
+    card.classList.toggle("hidden", !matches);
+  });
+});
+</script>
+
+</body>
+</html>
